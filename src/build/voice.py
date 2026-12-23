@@ -44,7 +44,15 @@ def norm(t, lang):
     else: t = t.replace('v', 'b').replace('h', '')
     return t
 NUMS = {'el': 'ένα έναν μία μια δύο τρία τρεις τέσσερα τέσσερις πέντε έξι επτά οκτώ εννιά δέκα έντεκα δώδεκα δεκαπέντε είκοσι τριάντα σαράντα πενήντα εξήντα ογδόντα εκατό και μισή τέταρτο κιλό'.split(), 'es': 'uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce quince veinte veintidós veinticinco treinta cuarenta cincuenta sesenta setenta cien y media cuarto kilo de'.split()}
+DIG = {}
+def digits():
+    for l in ('el', 'es'):
+        for k, L in parse(l)[-1]['nums'].items():
+            if k == 'price': DIG.update({(l, x[0]): x[2] for x in L})
 def score(lang, text, heard):
+    if not DIG: digits()
+    want = DIG.get((lang, text)); got = re.search(r'\d+(?:[.,:]\d+)?', heard)
+    if want and got: return 1.0 if got[0].replace(',', '.').replace(':', '.') == want else .5
     if re.search(r'\d', heard):  # the transcriber writes numbers as digits, so compare the other words
         bare = lambda t: ' '.join(w for w in re.sub(r'\d[\d.,:]*', ' ', t.lower()).split() if re.sub(r'\W', '', w) not in NUMS[lang] + ['kg'])
         text, heard = bare(text), bare(heard)

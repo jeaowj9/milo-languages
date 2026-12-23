@@ -4,7 +4,7 @@ s: αι = e, as in bed :: και = and
 s: ει, οι, η, υ, ι = ee, as in see (five spellings, one sound) :: είναι = is
 s: μπ = b :: μπαμπάς = dad
 s: ντ = d :: ντομάτα = tomato
-s: γκ, γγ = g, as in go :: γκαράζ = garage
+s: γκ, γγ = g as in go at the start of a word; ng as in finger in the middle :: γκαράζ = garage
 s: τζ = dz, as in adze :: τζατζίκι = tzatziki
 s: αυ, ευ = av or ev (af or ef before a hard sound) :: αύριο = tomorrow
 s: ευχ = efh: the υ turns into f :: ευχαριστώ = thank you
@@ -17,13 +17,13 @@ s: ρ = a quick tapped r :: παρακαλώ = please
 m: πότε=when / ποτέ=never
 m: νόμος=law / νομός=county
 m: γέρος=old man / γερός=strong
-m: φέρω=I bring / θέλω=I want
+m: φέσι=fez / θέση=seat
 m: δέντρο=tree / κέντρο=centre
-m: γάλα=milk / χαλά=it breaks
+m: γόμα=eraser / χώμα=soil
 m: τώρα=now / χώρα=country
 m: μιλώ=I talk / μήλο=apple
 m: πίνω=I drink / δίνω=I give
-m: δέκα=ten / θήκη=case
+m: δέμα=parcel / θέμα=topic
 # u1 | First hellos | Greet family, ask how they are, and keep going when you're lost
 ## Hello and how are you | Say hello to one person or to a room
 w: γεια σου = hello, bye (one person you know) // Literally "health to you". Γεια on its own is fine too.
@@ -32,6 +32,7 @@ w: τι κάνεις; = how are you? // Literally "what are you doing?". The Gre
 w: καλά = well, fine
 w: εσύ; = and you? // Also κι εσύ; with "and" in front.
 w: ευχαριστώ = thank you // The same root as "Eucharist".
+w: αντίο = goodbye // More final than γεια. Between friends, γεια σου is enough.
 r: Two ways to say "you" :: Greek has a **friendly you** for one person you know, and a **polite you** for strangers, older people and any group. Friendly forms often end in **-ς** (κάνεις). Polite ones end in **-τε** (κάνετε). With family, use the friendly one. Older relatives will be charmed by the polite one.
 g: Γεια σου Μαρία, τι [κάνεις|κάνετε]; = Hi Maria, how are you?
 g: Καλημέρα σας, τι [κάνετε|κάνεις]; = Good morning (to a stranger), how are you?
@@ -65,6 +66,8 @@ q: Πώς σε λένε; = What's your name? >> Με λένε Άλεξ. Εσέν
 q: Χαίρω πολύ! = Nice to meet you! >> Κι εγώ! = Me too!
 ## When you're lost | Slow people down and keep the talk in Greek
 w: δεν καταλαβαίνω = I don't understand // δεν before any verb makes it "not".
+w: ναι = yes // It sounds a bit like "nay", so it trips up English ears.
+w: όχι = no
 w: πιο αργά = more slowly
 w: παρακαλώ = please, you're welcome // Also how people answer the phone.
 w: πώς το λένε; = how do you say it? // Literally "how do they say it?"
@@ -89,8 +92,15 @@ T: Meeting an aunt | You've just arrived at a family lunch. Your partner's aunt 
 >: Με λένε Άλεξ. Χαίρω πολύ. = My name is Alex. Nice to meet you. | Say your name and that it's nice to meet her
 <: Κι εγώ! Πεινάς; Θέλεις να φας κάτι; = Me too! Are you hungry? Do you want to eat something?
 >: Συγγνώμη, δεν καταλαβαίνω. Πιο αργά, παρακαλώ. = Sorry, I don't understand. More slowly, please. | You didn't catch that. Ask her to slow down
-<: Θέλεις φαγητό; = Do you want food?
->: Ναι, ευχαριστώ! = Yes, thank you! | Accept
+>|: Συγγνώμη, ξανά, παρακαλώ. = Sorry, again, please. | You didn't catch that. Ask her to say it again
+<a: Θέλεις φαγητό; = Do you want food?
+<b: Θέλεις να φας κάτι; = Do you want to eat something?
+>: Ναι, ευχαριστώ! = Yes, thank you! | Say yes, thank you
+>|: Όχι, ευχαριστώ. = No, thank you. | Say no, thank you
+<a: Ωραία! Έλα, το τραπέζι είναι εδώ. = Great! Come, the table is here.
+<b: Όχι; Έναν καφέ; = No? A coffee?
+>a: Ευχαριστώ πολύ! = Thank you very much! | Thank her
+>b: Ναι, παρακαλώ. = Yes, please. | Say yes to the coffee
 # u2 | Ordering | Order food and drink, ask for the bill
 ## I'd like a coffee | Ask for what you want
 w: θέλω = I want
@@ -107,7 +117,7 @@ b: Θα ήθελα έναν καφέ, παρακαλώ. = I'd like a coffee, ple
 b: Έναν καφέ και ένα νερό, παρακαλώ. = A coffee and a water, please.
 p: Θα ήθελα {a} και {b}. = I'd like {a} and {b}.
  a: έναν καφέ=a coffee; ένα νερό=a water; μια μπίρα=a beer; ένα τσάι=a tea
- b: μια σαλάτα=a salad; ένα σάντουιτς=a sandwich; μια πορτοκαλάδα=an orange juice; ένα παγωτό=an ice cream
+ b: μια σαλάτα=a salad; ένα σάντουιτς=a sandwich; έναν χυμό πορτοκάλι=an orange juice; ένα παγωτό=an ice cream
 p: Δεν θέλω {a}. = I don't want {a}.
  a: καφέ=coffee; ζάχαρη=sugar; γάλα=milk; κρασί=wine
 q: Τι θα θέλατε; = What would you like? >> Θα ήθελα έναν καφέ, παρακαλώ. = I'd like a coffee, please.
@@ -120,9 +130,9 @@ w: τον κατάλογο = the menu // Think "catalogue".
 w: τι έχετε; = what do you have?
 w: έχει = it has, there is // In a shop or café, έχει means "is there any?"
 w: χωρίς = without
-r: "The" changes too :: **ο** καφές is "the coffee" when it's doing something. When you want it, order it or see it, it becomes **τον** καφέ. In the same way η becomes **την**, while το stays **το**. You'll hear it so often that it starts to sound right.
+r: "The" changes too :: **ο** καφές is "the coffee" when it's doing something. When you want it, order it or see it, it becomes **τον** καφέ. In the same way η becomes **την**, often shortened to **τη** (τη σαλάτα), while το stays **το**. You'll hear it so often that it starts to sound right.
 g: [Τον|Ο|Το] κατάλογο, παρακαλώ. = The menu, please.
-g: Θέλω [την|η|τον] σαλάτα. = I want the salad.
+g: Θέλω [τη|η|τον] σαλάτα. = I want the salad.
 g: Θέλω [το|τον|την] παγωτό. = I want the ice cream.
 b: Ένα τραπέζι για δύο, παρακαλώ. = A table for two, please.
 b: Τι έχετε σήμερα; = What do you have today?
@@ -157,10 +167,13 @@ T: Taverna by the sea | You're eating out with one other person. | m
 >: Ένα τραπέζι για δύο, παρακαλώ. = A table for two, please. | Ask for a table for two
 <: Βεβαίως. Τι θα θέλατε να πιείτε; = Of course. What would you like to drink?
 >: Θα ήθελα μια μπίρα και ένα νερό. = I'd like a beer and a water. | Order a beer and a water
+>|: Θα ήθελα ένα κρασί και ένα νερό. = I'd like a wine and a water. | Order a wine and a water
 <: Και για φαγητό; = And to eat?
 >: Έχετε ψάρι; = Do you have fish? | Ask if they have fish
 <: Ναι, είναι πολύ φρέσκο σήμερα. = Yes, it's very fresh today.
->: Ωραία. Ένα ψάρι και μια σαλάτα, παρακαλώ. = Great. A fish and a salad, please. | Order a fish and a salad
+<|: Λυπάμαι, σήμερα δεν έχουμε ψάρι. Έχουμε κοτόπουλο. = I'm sorry, we don't have fish today. We have chicken.
+>a: Ωραία. Ένα ψάρι και μια σαλάτα, παρακαλώ. = Great. A fish and a salad, please. | Order a fish and a salad
+>b: Εντάξει. Ένα κοτόπουλο και μια σαλάτα, παρακαλώ. = OK. A chicken and a salad, please. | Order what they have, and a salad
 <: Όλα καλά; = Is everything all right?
 >: Ναι, ήταν πολύ νόστιμο! Τον λογαριασμό, παρακαλώ. = Yes, it was delicious! The bill, please. | Say it was delicious and ask for the bill
 # u3 | Getting around | Find places and follow directions
@@ -198,8 +211,8 @@ g: Είμαι [στον|στο|στη] σταθμό. = I'm at the station.
 b: Ευθεία και μετά αριστερά. = Straight on and then left.
 b: Είναι δίπλα στο φαρμακείο. = It's next to the pharmacy.
 p: {a} και μετά {b}. = {a} and then {b}.
- a: Ευθεία=Straight on; Αριστερά=Left; Δεξιά=Right
- b: δεξιά=right; αριστερά=left; ευθεία=straight on
+ a: Ευθεία=Straight on; Λίγο ευθεία=Straight on a bit
+ b: δεξιά=right; αριστερά=left
 p: Είναι δίπλα {a}. = It's next to {a}.
  a: στο ξενοδοχείο=the hotel; στην παραλία=the beach; στον σταθμό=the station; στο κέντρο=the centre
 q: Πού είναι το φαρμακείο; = Where is the pharmacy? >> Ευθεία και μετά δεξιά. = Straight on and then right.
@@ -216,7 +229,7 @@ g: Πού [πας|πάω|πάει]; = Where are you going?
 g: [Πάμε|Πάω|Πάνε] στην παραλία! = Let's go to the beach!
 b: Ένα εισιτήριο για Αθήνα, παρακαλώ. = A ticket to Athens, please.
 b: Πότε φεύγει το λεωφορείο; = When does the bus leave?
-b: Εδώ, παρακαλώ. Ευχαριστώ! = Here, please. Thank you! (stopping a taxi)
+b: Εδώ, παρακαλώ. Ευχαριστώ! = Here, please. Thank you! (telling a taxi driver where to stop)
 p: Πάω {a}. = I'm going {a}.
  a: στην παραλία=to the beach; στο κέντρο=to the centre; στο αεροδρόμιο=to the airport; σπίτι=home; στον σταθμό=to the station
 p: Πότε φεύγει {a}; = When does {a} leave?
@@ -224,14 +237,21 @@ p: Πότε φεύγει {a}; = When does {a} leave?
 q: Πού πάτε; = Where are you going? >> Στο αεροδρόμιο, παρακαλώ. = To the airport, please.
 q: Πότε φεύγει το πλοίο; = When does the ferry leave? >> Φεύγει τώρα! = It's leaving now!
 T: Lost in town | You stop someone in the street. | f
->: Συγγνώμη, πού είναι ο σταθμός; = Excuse me, where is the station? | Get her attention and ask where the station is
-<: Ο σταθμός; Ευθεία και μετά αριστερά. = The station? Straight on and then left.
+>: Συγγνώμη, πού είναι ο σταθμός; = Excuse me, where is the station? | Ask where the station is
+>|: Συγγνώμη, πού είναι η παραλία; = Excuse me, where is the beach? | Ask where the beach is
+<a: Ο σταθμός; Ευθεία και μετά αριστερά. = The station? Straight on and then left.
+<b: Η παραλία; Δεξιά και μετά ευθεία. = The beach? Right and then straight on.
 >: Είναι μακριά; = Is it far? | Ask if it's far
 <: Όχι, είναι κοντά. Δίπλα στο ξενοδοχείο. = No, it's near. Next to the hotel.
->: Ευχαριστώ πολύ. = Thank you very much. | Thank her
-<: Πού πάτε; = Where are you going?
+<|: Λίγο. Αλλά έχει λεωφορείο. = A bit. But there's a bus.
+>a: Ευχαριστώ πολύ. = Thank you very much. | Thank her
+>b: Πού είναι η στάση; = Where is the bus stop? | Ask where the bus stop is
+<b: Είναι εκεί, δίπλα στο φαρμακείο. = It's there, next to the pharmacy.
+<: Και μετά πού πάτε; = And where are you going after that?
 >: Πάω στο αεροδρόμιο. = I'm going to the airport. | Say you're going to the airport
-<: Α, καλό ταξίδι! = Ah, have a good trip!
+>|: Πάω στο ξενοδοχείο. = I'm going to the hotel. | Say you're going to the hotel
+<a: Α, καλό ταξίδι! = Ah, have a good trip!
+<b: Ωραία, γεια σας! = Great, goodbye!
 # u4 | Family | Talk about who's who
 ## This is my family | Introduce and ask about relatives
 w: η μαμά μου = my mum
@@ -269,7 +289,7 @@ b: Έχεις αδέρφια; = Do you have brothers and sisters?
 b: Έχω μόνο μια αδερφή. = I only have one sister.
 b: Δεν έχω παιδιά. = I don't have children.
 p: {a} {b}. = {a} {b}.
- a: Έχω=I have; Έχουμε=We have; Έχουν=They have; Δεν έχω=I don't have
+ a: Έχω=I have; Έχουμε=We have; Έχουν=They have
  b: δύο παιδιά=two children; μια κόρη=a daughter; έναν γιο=a son; μεγάλη οικογένεια=a big family
 q: Έχεις αδέρφια; = Do you have brothers and sisters? >> Ναι, έχω έναν αδερφό. = Yes, I have a brother.
 q: Έχετε παιδιά; = Do you have children? >> Όχι, δεν έχουμε παιδιά. = No, we don't have children.
@@ -297,11 +317,16 @@ q: Πού μένει η αδερφή σου; = Where does your sister live? >> �
 T: Looking at photos | A grandmother is asking about the photos on your phone. | f
 <: Ποια είναι αυτή; = Who is she?
 >: Αυτή είναι η αδερφή μου. = This is my sister. | Say she's your sister
+>|: Αυτή είναι η θεία μου. = This is my aunt. | Say she's your aunt
 <: Πολύ όμορφη! Πού μένει; = Very beautiful! Where does she live?
 >: Μένει στην Αγγλία. = She lives in England. | Say she lives in England
+>|: Μένει στην Κύπρο. = She lives in Cyprus. | Say she lives in Cyprus
 <: Έχει παιδιά; = Does she have children?
 >: Ναι, έχει μια κόρη. = Yes, she has a daughter. | Say yes, a daughter
-<: Να σας ζήσει! Και οι γονείς σου, τι κάνουν; = May she live long! And how are your parents?
+>|: Όχι, δεν έχει παιδιά. = No, she doesn't have children. | Say no, she doesn't have children
+<a: Να της ζήσει! Μικρή είναι; = May she live long! Is she little?
+>a: Ναι, είναι μικρή και πολύ καλή. = Yes, she's little and very good. | Say yes, she's little and very good
+<: Και οι γονείς σου, τι κάνουν; = And how are your parents?
 >: Είναι πολύ καλά, ευχαριστώ. = They're very well, thank you. | Say they're very well
 # u5 | I want to, I can, I have to | Say almost anything with three small verbs
 ## I want to… | Join two verbs together
@@ -311,7 +336,7 @@ w: να φάω = (for me) to eat
 w: να πιω = (for me) to drink
 w: να δω = (for me) to see
 w: κάτι = something
-r: The most useful word in Greek :: English says "I want **to** go". Greek says "I want **that I** go": **θέλω να πάω**. The second verb keeps its ending, so both say who: θέλ**ω** να πά**ω**, θέλ**εις** να πα**ς**. After **να** many verbs use a shorter form, so learn να φάω, να πιω and να δω as pieces.
+r: The most useful word in Greek :: English says "I want **to** go". Greek says "I want **that I** go": **θέλω να πάω**. The second verb keeps its ending, so both say who: θέλ**ω** να πά**ω**, θέλ**εις** να πα**ς**. After **να** many verbs change their stem, so learn να φάω, να πιω and να δω as pieces.
 g: Θέλω να [πάω|πας|πάει] στην παραλία. = I want to go to the beach.
 g: Θέλεις να [φας|φάω|φάει] κάτι; = Do you want to eat something?
 g: Θέλω να [πιω|πιεις|πάω] έναν καφέ. = I want to drink a coffee.
@@ -366,11 +391,17 @@ q: Πρέπει να φύγεις; = Do you have to leave? >> Ναι, πρέπε
 T: Making a plan | A cousin wants to spend the day with you. | m
 <: Λοιπόν, τι θέλεις να κάνεις σήμερα; = So, what do you want to do today?
 >: Θέλω να πάω στην παραλία. = I want to go to the beach. | Say you want to go to the beach
-<: Ωραία! Θέλεις να φάμε πρώτα; = Great! Do you want us to eat first?
+>|: Θέλω να δω το κέντρο. = I want to see the centre. | Say you want to see the centre
+<a: Ωραία! Είναι πολύ κοντά. = Great! It's very near.
+<b: Ωραία! Είναι πολύ όμορφο. = Great! It's very beautiful.
+<: Θέλεις να φάμε πρώτα; = Do you want us to eat first?
 >: Ναι, θέλω να φάω κάτι. = Yes, I want to eat something. | Say yes, you want to eat something
+>|: Όχι, θέλω να πάω τώρα. = No, I want to go now. | Say no, you want to go now
 <: Μπορείς να μείνεις μέχρι το βράδυ; = Can you stay until the evening?
 >: Όχι, πρέπει να φύγω νωρίς. = No, I have to leave early. | Say no, you have to leave early
-<: Κρίμα! Μπορείς να έρθεις αύριο; = Pity! Can you come tomorrow?
+>|: Ναι, βέβαια! = Yes, of course! | Say yes, of course
+<a: Κρίμα! Μπορείς να έρθεις αύριο; = Pity! Can you come tomorrow?
+<b: Τέλεια! Μπορείς να έρθεις και αύριο; = Perfect! Can you come tomorrow too?
 >: Βέβαια! Πάμε τώρα; = Of course! Shall we go now? | Say of course, and suggest going now
 # u6 | Small talk | Chat about where you're from, work and Greek itself
 ## Where are you from? | Trade the basics
@@ -385,11 +416,11 @@ g: Είμαι [από|σε|για] την Αγγλία. = I'm from England.
 g: Μένω [στο|από το|το] Λονδίνο. = I live in London.
 g: Από πού [είσαι|είμαι|είναι]; = Where are you from?
 b: Είμαι από την Αγγλία, αλλά μένω εδώ. = I'm from England, but I live here.
-b: Είναι η πρώτη φορά μου στην Ελλάδα. = It's my first time in Greece.
+b: Είναι η πρώτη μου φορά στην Ελλάδα. = It's my first time in Greece.
 b: Μένω στο ξενοδοχείο. = I'm staying at the hotel.
 p: Είμαι από {a}, αλλά μένω {b}. = I'm from {a}, but I live {b}.
  a: την Αγγλία=England; την Ιρλανδία=Ireland; τη Σκωτία=Scotland; το Μάντσεστερ=Manchester
- b: στο Λονδίνο=in London; στην Κύπρο=in Cyprus; εδώ=here; κοντά στη θάλασσα=near the sea
+ b: στην Αθήνα=in Athens; στην Κύπρο=in Cyprus; εδώ=here; κοντά στη θάλασσα=near the sea
 q: Από πού είσαι; = Where are you from? >> Είμαι από την Αγγλία. Εσύ; = I'm from England. And you?
 q: Πού μένεις; = Where do you live? >> Μένω στο Λονδίνο. = I live in London.
 c: **Πόθεν είσαι;** is the Cypriot "where are you from?". You'll be asked it a lot.
@@ -438,11 +469,17 @@ T: On the ferry | The person beside you starts chatting. | f
 <: Ωραία θάλασσα σήμερα! Από πού είσαι; = Lovely sea today! Where are you from?
 >: Είμαι από την Αγγλία. Εσύ; = I'm from England. And you? | Say where you're from and ask back
 <: Από την Πάτρα. Μιλάς πολύ καλά ελληνικά! = From Patras. You speak very good Greek!
->: Ευχαριστώ, μιλάω λίγο. Μαθαίνω ακόμα. = Thank you, I speak a little. I'm still learning. | Thank her, say a little, you're still learning
+<|: Από τη Λεμεσό. Μιλάς ελληνικά; = From Limassol. Do you speak Greek?
+>a: Ευχαριστώ, μιλάω λίγο. Μαθαίνω ακόμα. = Thank you, I speak a little. I'm still learning. | Thank her, say a little, you're still learning
+>b: Μιλάω λίγο. Μαθαίνω ακόμα. = I speak a little. I'm still learning. | Say a little, you're still learning
 <: Μπράβο! Σου αρέσει η Ελλάδα; = Well done! Do you like Greece?
 >: Ναι, μου αρέσει πάρα πολύ. = Yes, I really like it. | Say you really like it
-<: Και τι δουλειά κάνεις; = And what do you do for work?
+>|: Ναι, μου αρέσει πολύ το φαγητό. = Yes, I really like the food. | Say yes, you really like the food
+<a: Χαίρομαι! Και τι δουλειά κάνεις; = I'm glad! And what do you do for work?
+<b: Βέβαια, το φαγητό είναι τέλειο! Και τι δουλειά κάνεις; = Of course, the food is perfect! And what do you do for work?
 >: Δουλεύω στο Λονδίνο. = I work in London. | Say you work in London
+>|: Δουλεύω σε γραφείο. = I work in an office. | Say you work in an office
+<: Κι εγώ! Καλό ταξίδι! = Me too! Have a good trip!
 # u7 | Around the table | Hold your own at a family meal
 ## Hungry and thirsty | Say how you feel
 w: πεινάω = I'm hungry
@@ -460,7 +497,7 @@ b: Λίγο ακόμα, παρακαλώ. = A little more, please.
 b: Ευχαριστώ, χόρτασα. = Thank you, I'm full.
 p: {a}, θέλω {b}. = {a}, I want {b}.
  a: Διψάω=I'm thirsty; Ζεσταίνομαι=I'm hot; Είμαι κουρασμέν<ος/η>=I'm tired
- b: ένα νερό=a water; έναν κρύο καφέ=a cold coffee; να κάτσω=to sit down; να πάω σπίτι=to go home
+ b: ένα νερό=a water; έναν κρύο καφέ=a cold coffee; ένα παγωτό=an ice cream
 q: Πεινάς; = Are you hungry? >> Ναι, πεινάω πολύ! = Yes, I'm very hungry!
 q: Λίγο ακόμα; = A little more? >> Όχι, ευχαριστώ, χόρτασα. = No, thank you, I'm full.
 ## Pass the bread | Ask for things and offer them
@@ -507,12 +544,15 @@ q: Στην υγειά μας! = Cheers! >> Στην υγειά μας! = Cheers
 T: Sunday lunch | Yiayia won't let you leave hungry. | f
 <: Έλα, κάτσε! Πεινάς; = Come, sit! Are you hungry?
 >: Ναι, πεινάω πολύ! = Yes, I'm very hungry! | Say you're very hungry
-<: Πάρε, πάρε! Σου αρέσει; = Take, take! Do you like it?
+>|: Λίγο, και διψάω πολύ. = A little, and I'm very thirsty. | Say a little, and that you're very thirsty
+<a: Πάρε, πάρε! Σου αρέσει; = Take, take! Do you like it?
+<b: Πάρε ένα νερό. Και φάε! Σου αρέσει; = Have a water. And eat! Do you like it?
 >: Είναι φανταστικό! Μαγειρεύεις πολύ καλά. = It's fantastic! You cook very well. | Praise the food and her cooking
 <: Λίγο ακόμα; = A little more?
 >: Ευχαριστώ, χόρτασα! = Thank you, I'm full! | Thank her, you're full
-<: Μα δεν έφαγες τίποτα! = But you've eaten nothing!
->: Λίγο ακόμα, παρακαλώ. = A little more, please. | Give in. Ask for a little more
+>|: Ναι, λίγο ακόμα, παρακαλώ. = Yes, a little more, please. | Say yes, a little more
+<a: Μα δεν έφαγες τίποτα! = But you've eaten nothing!
+>a: Εντάξει, λίγο ακόμα. = OK, a little more. | Give in. Have a little more
 <: Μπράβο! Στην υγειά μας! = Well done! Cheers!
 >: Στην υγειά μας! = Cheers! | Toast back
 # u8 | Numbers, shopping, time | Prices, quantities and what time it is
@@ -575,17 +615,22 @@ p: Τι ώρα {a}; = What time {a}?
  a: ανοίγει=does it open; κλείνει=does it close; φεύγουμε=are we leaving; τρώμε=are we eating; έρχεσαι=are you coming
 q: Τι ώρα φεύγουμε; = What time are we leaving? >> Στις εννιά το πρωί. = At nine in the morning.
 q: Τι ώρα είναι; = What time is it? >> Είναι πέντε και μισή. = It's half past five.
-T: A present for Mum | You're in a small gift shop. | f
+T: A present to take home | You're in a small gift shop. | f
 <: Καλημέρα! Μπορώ να βοηθήσω; = Good morning! Can I help?
 >: Ναι, ψάχνω ένα δώρο για τη μαμά μου. = Yes, I'm looking for a present for my mum. | Say you're looking for a present for your mum
+>|: Ναι, ψάχνω ένα δώρο για τον μπαμπά μου. = Yes, I'm looking for a present for my dad. | Say you're looking for a present for your dad
 <: Σας αρέσει αυτό; = Do you like this?
 >: Είναι πολύ όμορφο. Πόσο κάνει; = It's very beautiful. How much is it? | Say it's beautiful and ask the price
 <: Σαράντα πέντε ευρώ. = Forty-five euros.
->: Έχετε κάτι πιο φτηνό; = Do you have anything cheaper? | Ask for something cheaper
-<: Αυτό κάνει είκοσι ευρώ. = This one is twenty euros.
+<|: Δεκαπέντε ευρώ. = Fifteen euros.
+>a: Έχετε κάτι πιο φτηνό; = Do you have anything cheaper? | That's a lot. Ask for something cheaper
+>b: Είναι πολύ φτηνό! = It's very cheap! | That's a good price. Say it's very cheap
+<a: Αυτό κάνει είκοσι ευρώ. = This one is twenty euros.
+<b: Ναι, και είναι πολύ καλό. = Yes, and it's very good.
 >: Εντάξει, θα το πάρω. = OK, I'll take it. | Say you'll take it
 <: Τέλεια! Κάρτα ή μετρητά; = Perfect! Card or cash?
 >: Με κάρτα, παρακαλώ. = By card, please. | Pay by card
+>|: Μετρητά, παρακαλώ. = Cash, please. | Pay in cash
 # u9 | Plans | Talk about tomorrow
 ## I will | Turn any verb into the future
 w: θα = will
@@ -594,7 +639,7 @@ w: θα πάω = I'll go
 w: θα έρθω = I'll come
 w: θα σε πάρω = I'll call you // Short for θα σε πάρω τηλέφωνο.
 w: ίσως = maybe
-r: Swap να for θα :: You already know να πάω, να φάω, να δω. Put **θα** in place of να and you have the future: **θα πάω** I'll go, **θα φάω** I'll eat, **θα δω** I'll see. Not: δεν θα πάω. That's the whole future tense.
+r: Swap να for θα :: You already know να πάω, να φάω, να δω. Put **θα** in place of να and you have the future: **θα πάω** I'll go, **θα φάω** I'll eat, **θα δω** I'll see. For "won't", put δεν first: **δεν θα πάω**. That's the future you'll need most.
 g: Αύριο [θα|να|δεν] πάω στην παραλία. = Tomorrow I'll go to the beach.
 g: Τι θα [κάνεις|κάνω|κάνει] αύριο; = What will you do tomorrow?
 g: Θα [φάμε|φάω|φας] μαζί το βράδυ. = We'll eat together tonight.
@@ -634,28 +679,34 @@ w: βρέχει = it's raining
 w: αν = if
 w: καλύτερα = better
 w: σήμερα = today
-r: If this, then that :: **Αν** is "if", and the rest is what you know: **Αν βρέχει, θα μείνουμε σπίτι.** If it rains, we'll stay at home. Two short pieces and you've made a grown-up sentence.
-g: [Αν|Θα|Να] βρέχει, θα μείνω σπίτι. = If it rains, I'll stay at home.
+r: If this, then that :: **Αν** is "if", and for something that may happen later you use the same form as after να and θα: **Αν βρέξει, θα μείνουμε σπίτι.** If it rains, we'll stay at home. Two short pieces and you've made a grown-up sentence.
+g: [Αν|Θα|Να] βρέξει, θα μείνω σπίτι. = If it rains, I'll stay at home.
 g: Σήμερα [κάνει|είναι|έχω] ζέστη. = Today it's hot.
 g: Αν κάνει ζέστη, [θα|να|αν] πάμε στην παραλία. = If it's hot, we'll go to the beach.
 b: Κάνει πολλή ζέστη σήμερα! = It's very hot today!
-b: Αν βρέχει, θα μείνουμε σπίτι. = If it rains, we'll stay at home.
+b: Αν βρέξει, θα μείνουμε σπίτι. = If it rains, we'll stay at home.
 b: Καλύτερα να πάμε αύριο. = Better if we go tomorrow.
-p: Αν {a}, θα {b}. = If {a}, {b}.
- a: βρέχει=it's raining; κάνει ζέστη=it's hot; κάνει κρύο=it's cold; μπορώ=I can
- b: μείνω σπίτι=I'll stay at home; πάω στην παραλία=I'll go to the beach; έρθω μαζί σας=I'll come with you; σε πάρω=I'll call you
+p: Αν {a}, θα μείνω σπίτι. = If {a}, I'll stay at home.
+ a: βρέξει=it rains; κάνει κρύο=it's cold; έχει πολλή ζέστη=it's really hot
+p: Αν κάνει ζέστη, θα {a}. = If it's hot, I'll {a}.
+ a: πάω στην παραλία=go to the beach; πάω για μπάνιο=go for a swim; έρθω μαζί σας=come with you
 q: Τι καιρό κάνει; = What's the weather like? >> Κάνει πολλή ζέστη! = It's very hot!
 q: Πάμε στην παραλία; = Shall we go to the beach? >> Αν δεν βρέχει, πάμε! = If it isn't raining, let's go!
 T: The weekend | A friend rings to make plans. | m
 <: Έλα, τι κάνεις; Τι θα κάνεις το Σάββατο; = Hey, how are you? What are you doing on Saturday?
 >: Καλά! Ίσως πάω στην παραλία. = Good! Maybe I'll go to the beach. | Say you're good, and maybe you'll go to the beach
-<: Θα βρέχει το Σάββατο! Πάμε για φαγητό; = It'll be raining on Saturday! Shall we go for food?
+>|: Καλά! Δεν ξέρω. Εσύ; = Good! I don't know. And you? | Say you're good, you don't know, and ask him back
+<a: Θα βρέξει το Σάββατο! Πάμε για φαγητό; = It'll rain on Saturday! Shall we go for food?
+<b: Θα πάω για φαγητό με την Ελένη. Θέλεις να έρθεις μαζί μας; = I'm going for food with Eleni. Do you want to come with us?
 >: Καλή ιδέα! Τι ώρα; = Good idea! What time? | Agree and ask what time
-<: Στις οκτώ; Θα έρθει και η Ελένη. = At eight? Eleni's coming too.
->: Στις οκτώ και μισή, αν μπορείς. = At half past eight, if you can. | Suggest half past eight, if he can
+<: Στις οκτώ; = At eight?
+<|: Στις δέκα; = At ten?
+>a: Στις οκτώ και μισή, αν μπορείς. = At half past eight, if you can. | Suggest half past eight, if he can
+>b: Καλύτερα στις εννιά, αν μπορείς. = Better at nine, if you can. | That's late. Suggest nine, if he can
 <: Κανένα πρόβλημα. Ξέρεις πού είναι η ταβέρνα; = No problem. Do you know where the taverna is?
 >: Όχι, δεν ξέρω. Είναι στο κέντρο; = No, I don't know. Is it in the centre? | Say you don't know, and ask if it's in the centre
 <: Ναι, δίπλα στον σταθμό. Τα λέμε! = Yes, next to the station. See you!
+<|: Όχι, είναι κοντά στην παραλία. Τα λέμε! = No, it's near the beach. See you!
 >: Τα λέμε το Σάββατο! = See you on Saturday! | Say see you on Saturday
 # u10 | What happened | Tell people about your day
 ## I went, I ate, I saw | The past in small pieces
@@ -665,7 +716,7 @@ w: είδα = I saw
 w: ήπια = I drank
 w: χθες = yesterday
 w: έκανα = I did, I made
-r: One set of past endings :: Every past verb ends the same way: **-α** I, **-ες** you, **-ε** he or she, **-αμε** we, **-ατε** you (all), **-αν** they. So πήγ**α** I went, πήγ**ες** you went, πήγ**ε** she went, πήγ**αμε** we went. The stress steps back towards the start.
+r: One set of past endings :: Almost every past verb ends the same way: **-α** I, **-ες** you, **-ε** he or she, **-αμε** we, **-ατε** you (all), **-αν** they. So πήγ**α** I went, πήγ**ες** you went, πήγ**ε** she went, πήγ**αμε** we went. The stress steps back towards the start. The big exception is "I was": **ήμουν**.
 g: Χθες [πήγα|πήγες|πάω] στην παραλία. = Yesterday I went to the beach.
 g: Τι [έκανες|έκανα|κάνεις] χθες; = What did you do yesterday?
 g: [Φάγαμε|Έφαγα|Έφαγε] στην ταβέρνα. = We ate at the taverna.
@@ -696,7 +747,7 @@ b: Περάσαμε πολύ ωραία! = We had a lovely time!
 p: Πώς ήταν {a}; = How was {a}?
  a: το ταξίδι=the trip; η μέρα σου=your day; το φαγητό=the food; η θάλασσα=the sea; ο γάμος=the wedding
 p: Άργησα γιατί {a}. = I was late because {a}.
- a: έχασα το λεωφορείο=I missed the bus; δεν βρήκα ταξί=I didn't find a taxi; πήγα σε λάθος δρόμο=I went to the wrong street; είχε κίνηση=there was traffic
+ a: έχασα το λεωφορείο=I missed the bus; δεν βρήκα ταξί=I didn't find a taxi; πήρα λάθος δρόμο=I took the wrong road; είχε κίνηση=there was traffic
 q: Πώς ήταν η μέρα σου; = How was your day? >> Ήταν πολύ ωραία, ευχαριστώ. = It was lovely, thank you.
 q: Γιατί άργησες; = Why were you late? >> Γιατί έχασα το λεωφορείο. = Because I missed the bus.
 ## Have you ever? | Swap experiences
@@ -708,7 +759,7 @@ w: πριν = ago, before
 w: όταν = when (at the time that)
 r: Have been, have eaten :: As in English, use **έχω** plus a fixed form: **έχω πάει** I've been, **έχω φάει** I've eaten, **έχω δει** I've seen. That second word never changes. **Δεν έχω πάει ποτέ** is "I've never been".
 g: [Έχεις|Έχω|Έχει] πάει στην Κρήτη; = Have you been to Crete?
-g: Δεν έχω πάει [ποτέ|πότε|πριν]. = I've never been.
+g: Δεν έχω πάει [ποτέ|πότε|όταν]. = I've never been.
 g: Έχω [πάει|πάω|πήγα] δύο φορές. = I've been twice.
 b: Έχεις πάει στην Κύπρο; = Have you been to Cyprus?
 b: Δεν έχω πάει ποτέ, αλλά θέλω να πάω. = I've never been, but I want to go.
@@ -723,14 +774,21 @@ q: Πότε πήγες στην Κύπρο; = When did you go to Cyprus? >> Πή
 T: How was your trip? | You're back, and an uncle wants every detail. | m
 <: Καλώς ήρθες! Πώς ήταν το ταξίδι; = Welcome! How was the trip?
 >: Ήταν τέλειο! = It was perfect! | Say it was perfect
-<: Τι έκανες; Πες μου! = What did you do? Tell me!
+>|: Ήταν ωραίο, αλλά έβρεξε πολύ. = It was lovely, but it rained a lot. | Say it was lovely, but it rained a lot
+<a: Χαίρομαι! Τι έκανες; Πες μου! = I'm glad! What did you do? Tell me!
+<b: Κρίμα! Και τι έκανες; = What a shame! And what did you do?
 >: Πήγα στην παραλία και είδα τους φίλους μου. = I went to the beach and saw my friends. | You went to the beach and saw your friends
+>|: Έφαγα στην ταβέρνα και είδα την οικογένειά μου. = I ate at the taverna and saw my family. | You ate at the taverna and saw your family
 <: Έφαγες καλά; = Did you eat well?
 >: Ναι, έφαγα πάρα πολύ ψάρι! = Yes, I ate loads of fish! | Say you ate loads of fish
 <: Και γιατί άργησες σήμερα; = And why were you late today?
 >: Συγγνώμη, έχασα το λεωφορείο. = Sorry, I missed the bus. | Apologise: you missed the bus
+>|: Συγγνώμη, είχε κίνηση. = Sorry, there was traffic. | Apologise: there was traffic
 <: Δεν πειράζει. Έχεις πάει στην Κρήτη; = Never mind. Have you been to Crete?
 >: Όχι, δεν έχω πάει ποτέ, αλλά θέλω να πάω. = No, I've never been, but I want to go. | Never, but you want to go
+>|: Ναι, πήγα πέρσι. = Yes, I went last year. | Say yes, you went last year
+<a: Πρέπει να πας! = You have to go!
+<b: Τι ωραία! = How lovely!
 # u11 | When things go wrong | Get help fast
 ## I don't feel well | Explain what hurts
 w: δεν είμαι καλά = I'm not well
@@ -782,7 +840,7 @@ w: μπορείτε να = could you, can you (polite)
 r: Polite with -τε :: To hotel staff, waiters and strangers, use the **-τε** form: μπορεί**τε**, έχε**τε**, θέλε**τε**. After να it matches: μπορείτε να μου **δώσετε**, could you give me.
 g: [Μπορείτε|Μπορείς|Μπορώ] να μου δώσετε μια πετσέτα; = Could you give me a towel?
 g: Έχω [κράτηση|δωμάτιο|πρωινό] για τρεις νύχτες. = I have a booking for three nights.
-g: Τι ώρα [είναι|έχει|κάνει] το πρωινό; = What time is breakfast?
+g: Τι ώρα [είναι|έχω|κάνει] το πρωινό; = What time is breakfast?
 b: Καλησπέρα, έχω κράτηση. = Good evening, I have a booking.
 b: Τι ώρα είναι το πρωινό; = What time is breakfast?
 b: Μπορείτε να καλέσετε ένα ταξί; = Could you call a taxi?
@@ -795,13 +853,18 @@ q: Όλα καλά με το δωμάτιο; = Is everything OK with the room? >
 T: A bad morning | You go down to hotel reception. | m
 <: Καλημέρα σας! Όλα καλά; = Good morning! Is everything OK?
 >: Όχι, έχω ένα πρόβλημα. Το ντους δεν λειτουργεί. = No, I have a problem. The shower doesn't work. | Say you have a problem: the shower doesn't work
-<: Συγγνώμη! Θέλετε άλλο δωμάτιο; = Sorry! Would you like another room?
+>|: Όχι, έχω ένα πρόβλημα. Έχασα το κλειδί. = No, I have a problem. I lost the key. | Say you have a problem: you lost the key
+<a: Συγγνώμη! Θέλετε άλλο δωμάτιο; = Sorry! Would you like another room?
+<b: Δεν πειράζει. Θέλετε άλλο κλειδί; = Never mind. Would you like another key?
 >: Ναι, παρακαλώ. = Yes, please. | Accept
 <: Βεβαίως. Κάτι άλλο; = Of course. Anything else?
 >: Ναι, δεν είμαι καλά. Με πονάει το κεφάλι μου. = Yes, I'm not well. My head hurts. | You're not well: your head hurts
+>|: Ναι, δεν είμαι καλά. Με πονάει το στομάχι μου. = Yes, I'm not well. My stomach hurts. | You're not well: your stomach hurts
 <: Λυπάμαι! Θέλετε έναν γιατρό; = I'm sorry! Do you want a doctor?
 >: Όχι, ευχαριστώ. Πού είναι το φαρμακείο; = No, thank you. Where is the pharmacy? | No, but ask where the pharmacy is
-<: Δεξιά και μετά ευθεία. Περαστικά! = Right and then straight on. Get well soon!
+>|: Ναι, παρακαλώ. Χρειάζομαι έναν γιατρό. = Yes, please. I need a doctor. | Say yes, you need a doctor
+<a: Δεξιά και μετά ευθεία. Περαστικά! = Right and then straight on. Get well soon!
+<b: Θα καλέσω έναν τώρα. Περαστικά! = I'll call one now. Get well soon!
 >: Ευχαριστώ για τη βοήθεια! = Thank you for the help! | Thank him for the help
 # u12 | Real conversation | Give opinions, tell stories, keep it flowing
 ## I think that… | Have an opinion
@@ -866,11 +929,327 @@ c: **Εν πειράζει** is the Cypriot δεν πειράζει, and **τζ�
 T: Late-night catch-up | You're on the balcony with your partner's sister. | f
 <: Λοιπόν, πες μου! Πώς πάει η ζωή στην Αγγλία; = So, tell me! How's life in England?
 >: Καλά, αλλά κάνει πολύ κρύο! = Good, but it's very cold! | Say good, but it's very cold
+>|: Καλά, αλλά έχω πολλή δουλειά. = Good, but I have a lot of work. | Say good, but you have a lot of work
 <: Αλήθεια; Θέλεις να μείνεις εδώ; = Really? Do you want to live here?
 >: Μακάρι! Νομίζω ότι είναι πολύ όμορφα εδώ. = I wish! I think it's very beautiful here. | Say you wish! You think it's beautiful here
-<: Έλα του χρόνου για έναν μήνα! = Come next year for a month!
->: Καλή ιδέα! Εξαρτάται από τη δουλειά. = Good idea! It depends on work. | Good idea, but it depends on work
+>|: Δεν ξέρω. Εξαρτάται από τη δουλειά. = I don't know. It depends on work. | Say you don't know, it depends on work
+<a: Έλα του χρόνου για έναν μήνα! = Come next year for a month!
+<b: Καταλαβαίνω. Τότε έλα του χρόνου για έναν μήνα! = I understand. Then come next year for a month!
+>: Καλή ιδέα! Θέλω να έρθω με την οικογένειά μου. = Good idea! I want to come with my family. | Good idea, and you want to come with your family
 <: Τα ελληνικά σου είναι πολύ καλά τώρα. = Your Greek is very good now.
 >: Ευχαριστώ! Στην αρχή δεν καταλάβαινα τίποτα. = Thank you! At first I didn't understand anything. | Thank her. At first you understood nothing
 <: Είναι αργά. Πρέπει να κοιμηθώ. = It's late. I have to sleep.
->: Κι εγώ. Χάρηκα που μιλήσαμε. Καληνύχτα! = Me too. I'm glad we talked. Good night! | You too. Glad you talked. Good night
+<|: Θέλεις άλλον έναν καφέ; = Do you want another coffee?
+>a: Κι εγώ. Χάρηκα που μιλήσαμε. Καληνύχτα! = Me too. I'm glad we talked. Good night! | Me too. You're glad you talked. Good night
+>b: Καλή ιδέα! Και τώρα πες μου εσύ. = Good idea! And now you tell me. | Good idea. Now it's her turn to tell you things
+# u13 | Airport and flights | Check in, find your gate and sort out delays
+## Checking in | Drop your bag and get your seat
+w: η πτήση = the flight
+w: η βαλίτσα = the suitcase
+w: να παραδώσω = (for me) to hand in, to check in
+w: μια χειραποσκευή = a piece of hand luggage
+w: η θέση = the seat
+w: το παράθυρο = the window
+r: "Of" is an ending :: For "of the", **η** changes to **της**, and most of its words that end in **-α** or **-η** gain an **-ς**: η Αθήνα, το αεροδρόμιο **της Αθήνας**, Athens airport. Η πτήση, η ώρα **της πτήσης**, the time of the flight. You don't need to use it yet, but you'll see it on every airport sign.
+g: Θέλω να [παραδώσω|παραδώσεις|παραδώσει] μια βαλίτσα. = I want to check in a suitcase.
+g: Έχω μόνο μια [χειραποσκευή|πτήση|θέση]. = I only have one piece of hand luggage.
+g: Πού [είναι|είμαι|είσαι] η θέση μου; = Where is my seat?
+b: Θέλω να παραδώσω αυτή τη βαλίτσα. = I want to check in this suitcase.
+b: Μπορώ να έχω μια θέση στο παράθυρο; = Can I have a window seat?
+b: Ορίστε το διαβατήριό μου. = Here is my passport.
+p: Έχω {a}. = I have {a}.
+ a: δύο βαλίτσες=two suitcases; μια μικρή βαλίτσα=a small suitcase; μόνο μια χειραποσκευή=only one piece of hand luggage; πτήση για Λονδίνο=a flight to London
+p: Θέλω μια θέση {a}, παρακαλώ. = I want a seat {a}, please.
+ a: στο παράθυρο=by the window; στον διάδρομο=on the aisle; δίπλα στην αδερφή μου=next to my sister; κοντά στην έξοδο=near the exit
+q: Πόσες βαλίτσες έχετε; = How many suitcases do you have? >> Μόνο μία και μια χειραποσκευή. = Only one, and a piece of hand luggage.
+q: Παράθυρο ή διάδρομο; = Window or aisle? >> Παράθυρο, παρακαλώ. = Window, please.
+## Gates and delays | Find your gate and understand bad news
+w: η πύλη = the gate
+w: η κάρτα επιβίβασης = the boarding card
+w: η καθυστέρηση = the delay
+w: ακυρώθηκε = it's been cancelled
+w: στην ώρα της = on time (a flight)
+w: ήδη = already
+r: Already and not yet :: **Ήδη** is "already": Έφυγε **ήδη**; Has it left already? **Δεν … ακόμα** is "not yet": **Δεν** έφυγε **ακόμα**. Notice that the simple past does the job of "has left" too.
+g: [Έφυγε|Έφυγα|Έφυγες] ήδη η πτήση; = Has the flight left already?
+g: Δεν έφυγε [ακόμα|ήδη|πολύ]. = It hasn't left yet.
+g: Η πτήση [έχει|είναι|έχω] καθυστέρηση. = The flight is delayed.
+b: Συγγνώμη, πού είναι η πύλη; = Excuse me, where is the gate?
+b: Η πτήση φεύγει στην ώρα της; = Is the flight leaving on time?
+b: Η πτήση μου έχει δύο ώρες καθυστέρηση. = My flight is two hours late.
+p: Η πτήση για {a} {b}. = The flight to {a} {b}.
+ a: Λονδίνο=London; Αθήνα=Athens; Λάρνακα=Larnaca
+ b: έχει καθυστέρηση=is delayed; ακυρώθηκε=has been cancelled; φεύγει στην ώρα της=leaves on time; φεύγει στις εννιά=leaves at nine
+p: Συγγνώμη, πού μπορώ να {a}; = Excuse me, where can I {a}?
+ a: αγοράσω νερό=buy water; φάω κάτι=eat something; αλλάξω την πτήση μου=change my flight; περιμένω=wait
+q: Τι ώρα φεύγει η πτήση σας; = What time does your flight leave? >> Φεύγει στις έξι και μισή. = It leaves at half past six.
+q: Λυπάμαι, η πτήση ακυρώθηκε. = I'm sorry, the flight has been cancelled. >> Πότε φεύγει η επόμενη; = When does the next one leave?
+## Arriving | Get through passport control and find your bag
+w: ο έλεγχος διαβατηρίων = passport control
+w: για διακοπές = on holiday
+w: λίγες μέρες = a few days
+w: λείπει = it's missing
+w: νοίκιασα = I hired, I rented
+w: η έξοδος = the exit
+r: "For a week" with no "for" :: To say how long you're staying, just say the time: **θα μείνω μια εβδομάδα**, I'll stay for a week. **Θα μείνω τρεις μέρες**, I'll stay for three days. English needs "for". Greek leaves it out.
+g: Θα μείνω [μια|έναν|ένα] εβδομάδα. = I'll stay for a week.
+g: Είμαι εδώ [για|από|χωρίς] διακοπές. = I'm here on holiday.
+g: Η βαλίτσα μου δεν [ήρθε|ήρθα|ήρθες]. = My suitcase hasn't come.
+b: Είμαι εδώ για διακοπές με την οικογένειά μου. = I'm here on holiday with my family.
+b: Λείπει μια βαλίτσα. = One suitcase is missing.
+b: Νοίκιασα ένα αυτοκίνητο. = I hired a car.
+p: Θα μείνω {a}. = I'll stay {a}.
+ a: τρεις μέρες=for three days; μια εβδομάδα=for a week; δύο εβδομάδες=for two weeks; μέχρι την Κυριακή=until Sunday; με την οικογένειά μου=with my family
+p: Η βαλίτσα μου είναι {a}. = My suitcase is {a}.
+ a: μαύρη=black; μπλε=blue; κόκκινη=red; μεγάλη=big; πολύ μικρή=very small
+q: Γιατί ήρθατε στην Ελλάδα; = Why have you come to Greece? >> Για διακοπές. = On holiday.
+q: Πόσο θα μείνετε; = How long will you stay? >> Μια εβδομάδα, με την οικογένειά μου. = A week, with my family.
+T: A missing suitcase | You've landed, but your bag hasn't turned up. You go to the desk. | f
+<: Καλησπέρα σας. Τι έγινε; = Good evening. What happened?
+>: Η βαλίτσα μου δεν ήρθε. = My suitcase hasn't come. | Say your suitcase hasn't come
+<: Λυπάμαι. Από πού έρχεστε; = I'm sorry. Where are you coming from?
+>: Από το Λονδίνο. = From London. | Say from London
+>|: Από το Μάντσεστερ. = From Manchester. | Say from Manchester
+<: Και πώς είναι η βαλίτσα; = And what is the suitcase like?
+>: Είναι μεγάλη και μπλε. = It's big and blue. | Say it's big and blue
+>|: Είναι μικρή και μαύρη. = It's small and black. | Say it's small and black
+<: Εντάξει. Ένα λεπτό, παρακαλώ. = OK. One minute, please.
+<: Η βαλίτσα σας είναι στην Αγγλία. Θα έρθει αύριο. = Your suitcase is in England. It will come tomorrow.
+<|: Καλά νέα! Η βαλίτσα σας είναι εδώ. = Good news! Your suitcase is here.
+>a: Τι ώρα θα έρθει; = What time will it come? | Ask what time it will come
+<a: Στις δέκα το πρωί. Πού μένετε; = At ten in the morning. Where are you staying?
+>a: Μένω στο ξενοδοχείο, κοντά στην παραλία. = I'm staying at the hotel, near the beach. | Say you're at the hotel, near the beach
+>b: Τέλεια! Ευχαριστώ πολύ! = Perfect! Thank you very much! | React and thank her
+<: Καλές διακοπές! = Have a good holiday!
+# u14 | Emergencies | Call for help and explain what happened
+## Calling for help | Get an ambulance, the police or anyone nearby
+w: ένα ασθενοφόρο = an ambulance
+w: η αστυνομία = the police
+w: καλέστε = call (telling someone, politely)
+w: ελάτε = come (politely, or to a group)
+w: είναι επείγον = it's urgent
+w: γρήγορα = quickly
+r: Telling a stranger what to do :: The polite order ends in **-τε**, like every polite form: καλέσ**τε**, call. Ελά**τε**, come. Περιμένε**τε**, wait. Κοιτάξ**τε**, look. To shout for help, **βοήθεια!** is all you need.
+g: [Καλέστε|Καλώ|Καλεί] ένα ασθενοφόρο! = Call an ambulance!
+g: [Ελάτε|Έρχομαι|Έρχεται] γρήγορα, παρακαλώ! = Come quickly, please!
+g: [Είναι|Έχει|Κάνει] επείγον. = It's urgent.
+b: Καλέστε την αστυνομία, παρακαλώ! = Call the police, please!
+b: Χρειάζομαι βοήθεια, είναι επείγον. = I need help, it's urgent.
+b: Ελάτε γρήγορα! Είμαστε στην παραλία. = Come quickly! We're at the beach.
+p: Καλέστε {a}! = Call {a}!
+ a: ένα ασθενοφόρο=an ambulance; την αστυνομία=the police; έναν γιατρό=a doctor; την πυροσβεστική=the fire brigade; την οικογένειά μου=my family
+p: Είμαστε {a}. = We're {a}.
+ a: στην παραλία=at the beach; δίπλα στο ξενοδοχείο=next to the hotel; στο κέντρο=in the centre; κοντά στον σταθμό=near the station
+q: Τι συμβαίνει; = What's happening? >> Χρειάζομαι ένα ασθενοφόρο, είναι επείγον. = I need an ambulance, it's urgent.
+q: Πού είστε; = Where are you? >> Είμαστε στην παραλία, κοντά στο ξενοδοχείο. = We're at the beach, near the hotel.
+## What happened | Say who is hurt and what was taken
+w: ένα ατύχημα = an accident
+w: έπεσε = he fell, she fell
+w: δεν μπορεί να αναπνεύσει = he can't breathe, she can't breathe
+w: έχει τις αισθήσεις του = he's conscious // For a woman: έχει τις αισθήσεις της.
+w: μου έκλεψαν = they stole (something of mine)
+w: το χέρι = the hand, the arm
+r: "They" when you don't know who :: Greek says **μου έκλεψαν το κινητό**, "they stole me the phone", where English says "my phone's been stolen". It's the same "they" as in **με λένε**, they call me. The **μου** shows it happened to you.
+g: Η μαμά μου [έπεσε|έπεσα|έπεσες]. = My mum fell.
+g: Μου [έκλεψαν|έκλεψα|κλέβω] την τσάντα. = My bag has been stolen.
+g: Ο γιος μου δεν [μπορεί|μπορώ|μπορείς] να αναπνεύσει. = My son can't breathe.
+b: Έγινε ένα ατύχημα! = There's been an accident!
+b: Ο παππούς μου έπεσε. = My grandad fell.
+b: Μου έκλεψαν το κινητό. = My mobile has been stolen.
+p: {a} έπεσε. = {a} fell.
+ a: Η μαμά μου=My mum; Ο παππούς μου=My grandad; Ο γιος μου=My son; Μια κυρία=A lady
+p: Μου έκλεψαν {a}. = {a} has been stolen.
+ a: το κινητό=my mobile; το διαβατήριο=my passport; την τσάντα=my bag; το πορτοφόλι=my wallet; τη βαλίτσα=my suitcase
+q: Τι έπαθε; = What happened to her? >> Έπεσε και πονάει το χέρι της. = She fell and her arm hurts.
+q: Έχει τις αισθήσεις του; = Is he conscious? >> Ναι, αλλά δεν μπορεί να μιλήσει. = Yes, but he can't speak.
+## At the doctor's | Answer the questions a doctor asks
+w: από χθες = since yesterday
+w: έχω πυρετό = I have a temperature
+w: έχω αλλεργία = I have an allergy
+w: ένα χάπι = a tablet
+w: κάθε οκτώ ώρες = every eight hours
+w: η ασφάλεια = the insurance
+r: It hurts since yesterday :: English says "it **has hurt** since yesterday". Greek stays in the present, because it still hurts: **με πονάει από χθες**. The same goes for living and learning: **μένω εδώ από τον Μάιο**, I've lived here since May.
+g: Με πονάει [από|χωρίς|για] χθες. = It's hurt since yesterday.
+g: [Έχω|Είμαι|Έχεις] πυρετό. = I have a temperature.
+g: Έχω αλλεργία [στην|στον|στο] πενικιλίνη. = I'm allergic to penicillin.
+b: Έχω πυρετό από χθες. = I've had a temperature since yesterday.
+b: Πόσα χάπια πρέπει να πάρω; = How many tablets do I have to take?
+b: Ένα χάπι κάθε οκτώ ώρες. = One tablet every eight hours.
+p: Με πονάει από {a}. = It's hurt since {a}.
+ a: χθες=yesterday; τη Δευτέρα=Monday; το πρωί=this morning; προχθές=the day before yesterday
+p: Έχω αλλεργία {a}. = I'm allergic {a}.
+ a: στην πενικιλίνη=to penicillin; στους ξηρούς καρπούς=to nuts; στο γάλα=to milk; στα ψάρια=to fish
+q: Από πότε σας πονάει; = How long has it hurt? >> Από χθες το βράδυ. = Since last night.
+q: Παίρνετε κάποιο φάρμακο; = Do you take any medicine? >> Όχι, κανένα. = No, none.
+T: Calling 112 | Your grandad is in trouble. You ring for help. | f
+<: Εκατόν δώδεκα, τι συμβαίνει; = 112, what's happening?
+>: Ο παππούς μου έπεσε. Χρειάζομαι ένα ασθενοφόρο. = My grandad fell. I need an ambulance. | Your grandad fell. Ask for an ambulance
+>|: Ο παππούς μου δεν μπορεί να αναπνεύσει. Είναι επείγον! = My grandad can't breathe. It's urgent! | Your grandad can't breathe. Say it's urgent
+<: Εντάξει, ηρεμήστε. Πού είστε; = OK, stay calm. Where are you?
+>: Είμαστε στο σπίτι, δίπλα στον σταθμό. = We're at home, next to the station. | Say you're at home, next to the station
+>|: Είμαστε στο ξενοδοχείο, κοντά στην παραλία. = We're at the hotel, near the beach. | Say you're at the hotel, near the beach
+<: Έχει τις αισθήσεις του; = Is he conscious?
+>: Ναι, αλλά δεν είναι καλά. = Yes, but he isn't well. | Say yes, but he isn't well
+<: Πόσων χρονών είναι; = How old is he?
+>: Είναι ογδόντα χρονών. = He's eighty. | Say he's eighty
+>|: Είναι εβδομήντα πέντε χρονών. = He's seventy-five. | Say he's seventy-five
+<: Το ασθενοφόρο θα έρθει σε δέκα λεπτά. = The ambulance will come in ten minutes.
+<|: Το ασθενοφόρο θα έρθει σε πέντε λεπτά. = The ambulance will come in five minutes.
+>: Ευχαριστώ! Γρήγορα, παρακαλώ! = Thank you! Quickly, please! | Thank her and ask them to be quick
+<: Μην κλείσετε. Είμαι εδώ μαζί σας. = Don't hang up. I'm here with you.
+# u15 | On the phone and goodbyes | Take a call, leave a message and say goodbye warmly
+## Answering the phone | Say who you are and ask for someone
+w: εμπρός; = hello? (answering the phone) // You'll also hear Παρακαλώ; and, between friends, Έλα!
+w: είναι εκεί η Άννα; = is Anna there?
+w: ποιος είναι; = who is it?
+w: ένα λεπτό = one minute, just a moment
+w: δεν είναι εδώ = he's not here, she's not here
+w: αργότερα = later
+r: On the phone :: "It's Alex" is **είμαι ο Άλεξ**, "I am the Alex". When you talk about someone, their name takes ο or η, so you ask **είναι εκεί η Άννα;** To say "I'll call", Greek uses **παίρνω**, "I take": **θα σε πάρω**, I'll call you. **Πήρα**, I called.
+g: Είναι εκεί [η|την|της] Άννα; = Is Anna there?
+g: Γεια σας, [είμαι|είσαι|έχω] ο Άλεξ. = Hello, it's Alex.
+g: Θα σε πάρω [αργότερα|χθες|πέρσι]. = I'll call you later.
+b: Γεια σας, είμαι ο Άλεξ. Είναι εκεί η Άννα; = Hello, it's Alex. Is Anna there?
+b: Ένα λεπτό, παρακαλώ. = One minute, please.
+b: Εντάξει, θα πάρω αργότερα. = OK, I'll call later.
+p: Γεια σας, είμαι {a}. Είναι εκεί {b}; = Hello, it's {a}. Is {b} there?
+ a: ο Άλεξ=Alex; ο αδερφός του Νίκου=Nikos's brother; η φίλη της Μαρίας=Maria's friend (a woman)
+ b: η Άννα=Anna; η μαμά σας=your mum; η γιαγιά=Grandma
+p: {a} δεν είναι εδώ. = {a} isn't here.
+ a: Η Άννα=Anna; Ο μπαμπάς μου=My dad; Η γιαγιά=Grandma; Η αδερφή μου=My sister
+q: Ποιος είναι; = Who is it? >> Είμαι ο Άλεξ, από την Αγγλία. = It's Alex, from England.
+q: Συγγνώμη, δεν είναι εδώ τώρα. = Sorry, she's not here right now. >> Εντάξει, θα πάρω αργότερα. = OK, I'll call later.
+## A bad line | Cope when you can't hear, and leave a message
+w: δεν σε ακούω = I can't hear you
+w: κόβεται = it's cutting out (the line)
+w: ένα μήνυμα = a message
+w: πες της ότι = tell her that // For a man: πες του ότι.
+w: ο αριθμός μου = my number
+w: πιο δυνατά = louder
+r: Tell me, tell him, tell her :: You know **πες μου**, tell me. Change the little word and you can pass on a message: **πες του**, tell him. **Πες της**, tell her. Then add **ότι** and the message: **πες της ότι πήρα**, tell her that I called.
+g: Δεν [σε|σου|εσύ] ακούω καλά. = I can't hear you well.
+g: Πες της [ότι|να|αν] πήρα τηλέφωνο. = Tell her that I called.
+g: Μπορείς να μιλήσεις πιο [δυνατά|πολύ|πάρα]; = Can you speak louder?
+b: Συγγνώμη, δεν σε ακούω. Κόβεται. = Sorry, I can't hear you. It's cutting out.
+b: Μπορώ να αφήσω ένα μήνυμα; = Can I leave a message?
+b: Μου στέλνεις ένα μήνυμα; = Can you send me a message?
+p: Πες της ότι {a}. = Tell her that {a}.
+ a: πήρα τηλέφωνο=I called; θα αργήσω=I'll be late; είμαι στο αεροδρόμιο=I'm at the airport; θα την πάρω αύριο=I'll call her tomorrow
+p: Δεν σε ακούω. Μπορείς να {a}; = I can't hear you. Can you {a}?
+ a: μιλήσεις πιο δυνατά=speak louder; το πεις ξανά=say it again; με πάρεις ξανά=call me again; μου στείλεις μήνυμα=send me a message
+q: Με ακούς; = Can you hear me? >> Όχι πολύ καλά. Κόβεται. = Not very well. It's cutting out.
+q: Θέλεις να αφήσεις μήνυμα; = Do you want to leave a message? >> Ναι, πες της ότι πήρα τηλέφωνο. = Yes, tell her that I called.
+## Saying goodbye | Leave warmly, more than once
+w: φεύγω = I'm leaving, I'm off
+w: χάρηκα πολύ = it was a real pleasure
+w: θα μου λείψεις = I'm going to miss you // Literally "you will be missing to me".
+w: να προσέχεις = take care
+w: φιλιά = kisses (how friends sign off)
+w: σύντομα = soon
+r: Missing works like liking :: Remember **μου αρέσει**, "it pleases me"? Missing someone turns round the same way: **θα μου λείψεις**, "you will be missing to me". For a group, or politely: **θα μου λείψετε**. And as you go, expect **στο καλό**, "go to the good".
+g: Θα μου [λείψεις|λείψω|λείπω]. = I'm going to miss you.
+g: Να [προσέχεις|προσέχω|πρόσεξα]! = Take care!
+g: Ευχαριστώ [για|σε|από] όλα. = Thank you for everything.
+b: Φεύγω, είναι αργά. = I'm off, it's late.
+b: Ευχαριστώ για όλα. Χάρηκα πολύ. = Thank you for everything. It was a real pleasure.
+b: Να προσέχεις! Θα σε πάρω σύντομα. = Take care! I'll call you soon.
+p: Τα λέμε {a}. = See you {a}.
+ a: αύριο=tomorrow; τη Δευτέρα=on Monday; σύντομα=soon; το καλοκαίρι=in the summer; του χρόνου=next year
+p: Ευχαριστώ για {a}. = Thank you for {a}.
+ a: όλα=everything; το φαγητό=the food; τη βοήθεια=the help; το δώρο=the present
+q: Φεύγεις κιόλας; = Are you leaving already? >> Ναι, η πτήση μου φεύγει στις οκτώ. = Yes, my flight leaves at eight.
+q: Θα μου λείψεις! = I'm going to miss you! >> Κι εσύ θα μου λείψεις! = I'm going to miss you too!
+T: Ringing before you fly home | You ring your partner's mum to say goodbye. | f
+<: Εμπρός; = Hello?
+>: Γεια σας, είμαι ο Άλεξ. Είναι εκεί η Άννα; = Hello, it's Alex. Is Anna there? | Say who you are and ask for Anna
+>|: Γεια σας, είμαι ο Άλεξ. Τι κάνετε; = Hello, it's Alex. How are you? | Say who you are and ask how she is
+<a: Όχι, η Άννα δεν είναι εδώ. Θέλεις να αφήσεις μήνυμα; = No, Anna isn't here. Do you want to leave a message?
+<b: Άλεξ! Πολύ καλά. Είσαι στο αεροδρόμιο; = Alex! Very well. Are you at the airport?
+>a: Ναι, πείτε της ότι πήρα τηλέφωνο. = Yes, tell her that I called. | Say yes: tell her that you called
+>b: Ναι, η πτήση μου φεύγει στις οκτώ. = Yes, my flight leaves at eight. | Say yes, your flight leaves at eight
+<: Συγγνώμη, δεν σε ακούω καλά. Τι είπες; = Sorry, I can't hear you well. What did you say?
+<|: Και πότε θα έρθεις ξανά; = And when will you come again?
+>a: Είπα, ευχαριστώ για όλα! = I said, thank you for everything! | Repeat it: you said thank you for everything
+>b: Ίσως το καλοκαίρι. = Maybe in the summer. | Say maybe in the summer
+<: Θα μας λείψεις! = We're going to miss you!
+>: Κι εσείς θα μου λείψετε. Χάρηκα πολύ. = I'll miss you all too. It was a real pleasure. | You'll miss them too. It was a real pleasure
+<: Καλό ταξίδι! Φιλιά! = Have a good trip! Kisses!
+>: Φιλιά! Τα λέμε σύντομα! = Kisses! See you soon! | Sign off and say see you soon
+# u16 | Ages, days and children | Talk about ages, the week and the little ones
+## How old are you? | Ages and birthdays
+w: πόσων χρονών είσαι; = how old are you?
+w: είμαι τριάντα χρονών = I'm thirty // Literally "I am of thirty years".
+w: τα γενέθλια = the birthday
+w: γεννήθηκα = I was born
+w: γίνεται = he turns, she turns (an age)
+w: νέος, νέα = young (a man, a woman)
+r: Of how many years :: Age uses **είμαι** plus a number plus **χρονών**. Most numbers stay the same, but one, three and four change: **ενός χρόνου**, one year old, **τριών** χρονών, **τεσσάρων** χρονών. To say "in" a month, use **τον**: τον Ιανουάριο, τον Μάρτιο, τον Μάιο, τον Αύγουστο. The names sound close to English.
+g: Πόσων χρονών [είσαι|έχεις|κάνεις]; = How old are you?
+g: Η κόρη μου [είναι|έχει|κάνει] οκτώ χρονών. = My daughter is eight.
+g: Τα γενέθλιά μου είναι [τον|τη|το] Μάιο. = My birthday is in May.
+b: Είμαι τριάντα πέντε χρονών. = I'm thirty-five.
+b: Πότε είναι τα γενέθλιά σου; = When is your birthday?
+b: Η κόρη μου γίνεται δέκα χρονών αύριο. = My daughter turns ten tomorrow.
+p: {a} είναι {b} χρονών. = {a} is {b}.
+ a: Ο γιος μου=My son; Η κόρη μου=My daughter; Ο αδερφός της=Her brother
+ b: τριών=three; έξι=six; εννιά=nine; δώδεκα=twelve
+p: Τα γενέθλιά μου είναι τον {a}. = My birthday is in {a}.
+ a: Ιανουάριο=January; Μάρτιο=March; Ιούνιο=June; Αύγουστο=August; Οκτώβριο=October; Δεκέμβριο=December
+q: Πόσων χρονών είσαι; = How old are you? >> Είμαι σαράντα χρονών. = I'm forty.
+q: Πόσων χρονών είναι ο γιος σου; = How old is your son? >> Είναι έξι χρονών. = He's six.
+## Days and routines | Say what you do each week
+w: Δευτέρα, Τρίτη, Τετάρτη = Monday, Tuesday, Wednesday
+w: Πέμπτη, Παρασκευή = Thursday, Friday
+w: το σαββατοκύριακο = the weekend
+w: κάθε μέρα = every day
+w: συνήθως = usually
+w: την επόμενη εβδομάδα = next week
+r: Every never changes :: **Κάθε** works with anything and never changes: κάθε μέρα, κάθε πρωί, κάθε Κυριακή. "From Monday to Friday" is **από Δευτέρα μέχρι Παρασκευή**, from Monday until Friday.
+g: Δουλεύω [από|σε|χωρίς] Δευτέρα μέχρι Παρασκευή. = I work from Monday to Friday.
+g: [Κάθε|Όλα|Πολύ] Κυριακή τρώμε μαζί. = Every Sunday we eat together.
+g: Τα λέμε την [επόμενη|επόμενο|επόμενος] εβδομάδα. = See you next week.
+b: Δουλεύω από Δευτέρα μέχρι Παρασκευή. = I work from Monday to Friday.
+b: Συνήθως τρώμε μαζί την Κυριακή. = We usually eat together on Sunday.
+b: Τι θα κάνεις το σαββατοκύριακο; = What are you doing at the weekend?
+p: Θα έρθω την {a}. = I'll come on {a}.
+ a: Τρίτη=Tuesday; Τετάρτη=Wednesday; Πέμπτη=Thursday; Παρασκευή=Friday; Κυριακή=Sunday
+p: {a} πάω {b}. = {a} I go {b}.
+ a: Κάθε μέρα=Every day; Κάθε Τρίτη=Every Tuesday; Το σαββατοκύριακο=At the weekend
+ b: στην παραλία=to the beach; στην αγορά=to the market; στη γιαγιά=to Grandma's
+q: Ποια μέρα έρχεσαι; = What day are you coming? >> Έρχομαι την Πέμπτη το βράδυ. = I'm coming on Thursday evening.
+q: Δουλεύεις το σαββατοκύριακο; = Do you work at the weekend? >> Όχι, δουλεύω από Δευτέρα μέχρι Παρασκευή. = No, I work from Monday to Friday.
+## With the children | Play, praise and keep them safe
+w: πώς τον λένε; = what's his name? // For a girl: πώς τη λένε;
+w: να παίξουμε = (for us) to play
+w: το σχολείο = the school
+w: πρόσεχε! = careful!
+w: τι θα παίξουμε; = what shall we play?
+w: πάμε για ύπνο = let's go to bed
+r: Small and sweet :: Add **-άκι** and things get smaller and warmer: παιδί gives παιδ**άκι**, little child. Νερό gives νερ**άκι**, a drop of water. Λεπτό gives λεπτ**άκι**, just a minute. You'll hear it all day around children, and in cafés too.
+g: Θέλεις να [παίξουμε|παίξω|παίξει]; = Do you want us to play?
+g: Πηγαίνει [στο|στη|στον] σχολείο. = He goes to school.
+g: [Πώς|Πού|Πότε] τη λένε; = What's her name?
+b: Θέλεις να παίξουμε μαζί; = Do you want to play together?
+b: Πρόσεχε τον σκύλο! = Watch out for the dog!
+b: Σου αρέσει το σχολείο; = Do you like school?
+p: Θέλεις να {a} μαζί; = Do you want to {a} together?
+ a: παίξουμε=play; τραγουδήσουμε=sing; δούμε μια ταινία=watch a film; φάμε παγωτό=have ice cream; κολυμπήσουμε=swim
+p: Πρόσεχε {a}! = Watch out for {a}!
+ a: τον σκύλο=the dog; το αυτοκίνητο=the car; το νερό=the water; την πόρτα=the door
+q: Τι θα παίξουμε; = What shall we play? >> Ποδόσφαιρο! = Football!
+q: Πώς λένε την κόρη σου; = What's your daughter's name? >> Τη λένε Ελένη και είναι έξι χρονών. = Her name is Eleni and she's six.
+T: At the playground | You're watching a little boy play. A dad on the next bench starts chatting. | m
+<: Γεια σας! Πώς τον λένε; = Hello! What's his name?
+>: Τον λένε Γιώργο. Είναι έξι χρονών. = His name is George. He's six. | Say his name is George and he's six
+>|: Τον λένε Γιώργο. Είναι ο γιος της αδερφής μου. = His name is George. He's my sister's son. | Say his name is George and he's your sister's son
+<: Τι ωραία! Η κόρη μου είναι πέντε χρονών. = How lovely! My daughter is five.
+>: Πώς τη λένε; = What's her name? | Ask her name
+<: Τη λένε Ελένη. Ο Γιώργος πηγαίνει στο σχολείο; = Her name is Eleni. Does George go to school?
+>: Ναι, πηγαίνει στο σχολείο στην Αγγλία. = Yes, he goes to school in England. | Say yes, he goes to school in England
+<: Ωραία! Θα έρθετε αύριο; = Great! Will you come tomorrow?
+>: Ναι, θα έρθουμε το απόγευμα. = Yes, we'll come in the afternoon. | Say yes, in the afternoon
+>|: Όχι, αύριο πάμε σπίτι. = No, we're going home tomorrow. | Say no, you're going home tomorrow
+<a: Τέλεια! Τα λέμε αύριο. = Perfect! See you tomorrow.
+<b: Κρίμα! Καλό ταξίδι! = What a shame! Have a good trip!
+>: Γεια σου, Ελένη! = Bye, Eleni! | Say bye to Eleni
