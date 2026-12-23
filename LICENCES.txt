@@ -1,0 +1,9 @@
+Milo: licences and credits
+
+Course text and app code: written for this project.
+Greek and English voices: made with Supertonic 3 by Supertone Inc. (code MIT; model under the OpenRAIL-M licence), run with sherpa-onnx (Apache 2.0). These are computer voices, not recordings of people.
+Spanish voices: made with Piper (rhasspy/piper-voices).
+  "sharvard": trained on the Sharvard Corpus, Universidad del Pais Vasco and University of Edinburgh, CC BY 3.0. https://datashare.ed.ac.uk/handle/10283/574
+  "davefx": trained on NabuCasa voice-datasets, CC0.
+Lettering: Commissioner by Kostas Bartsokas, SIL Open Font License 1.1 (fonts/OFL.txt).
+Review timing: the FSRS-5 formulas and default weights published by Open Spaced Repetition.
