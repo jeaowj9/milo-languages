@@ -1,0 +1,19 @@
+# Milo: speak Greek and Spanish
+
+A personal, speaking-first course for travel and family. It installs on an iPhone from the browser and works offline.
+Static files only. Progress stays on the device.
+
+Live: https://jeaowj9.github.io/milo-languages/
+
+- `src/content/el.txt`, `src/content/es.txt`: the whole course, one line per word, sentence, rule or conversation line. Edit these to change the course.
+- `src/app/`: the app. `src/build/`: turns the course text into data, records the clips and builds the site.
+- `docs/`: the built site that GitHub Pages serves. Don't edit it by hand.
+
+## Changing the course
+1. Edit `src/content/*.txt`. `python3 src/build/parse.py` checks it.
+2. `python3 src/build/voice.py 0 1 record` records anything new, then `python3 src/build/voice.py 0 1 check` transcribes each clip and re-records ones that don't match. Needs `sherpa-onnx`, `piper-tts`, `scipy`, `soundfile`, `ffmpeg`, and the voice models named at the top of `voice.py` in the folder set by `VOICES`.
+3. `python3 src/build/pack.py docs` rebuilds the site.
+
+Clips are cached in `src/work` and `src/mp3`, which aren't in the repository, so a fresh copy re-records everything.
+
+Licences: see `docs/LICENCES.txt`.

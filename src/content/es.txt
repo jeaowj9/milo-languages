@@ -1,0 +1,865 @@
+# sounds | Sounds of Spanish | Hear and say the sounds English doesn't have
+s: a, e, i, o, u = always short and pure: ah, eh, ee, oh, oo :: uno = one
+s: j = the ch in Scottish loch :: hijo = son
+s: ge, gi = the same loch sound :: gente = people
+s: ll, y = y, as in yes :: calle = street
+s: ñ = ny, as in canyon :: mañana = tomorrow
+s: h = always silent :: hola = hello
+s: v = exactly like b :: vino = wine
+s: z, ce, ci = th, as in think (in Spain) :: gracias = thank you
+s: que, qui = ke, ki: the u is silent :: quiero = I want
+s: gue, gui = ge, gi with a hard g: the u is silent :: guitarra = guitar
+s: r = one quick tap of the tongue :: pero = but
+s: rr, or r at the start = a roll, several taps :: perro = dog
+s: d between vowels = soft, like th in this :: nada = nothing
+m: pero=but / perro=dog
+m: caro=expensive / carro=cart
+m: casa=house / caza=hunting
+m: hablo=I speak / habló=he spoke
+m: esta=this / está=he is
+m: pena=shame / peña=group of friends
+m: hijo=son / higo=fig
+m: cero=zero / cerro=hill
+m: tomo=I take / tomó=he took
+m: coser=to sew / cocer=to boil
+# u1 | First hellos | Greet family, ask how they are, and keep going when you're lost
+## Hello and how are you | Say hello to one person or to a room
+w: hola = hello
+w: buenos días = good morning // Until lunch. After that it's buenas tardes, then buenas noches.
+w: ¿qué tal? = how's it going? // Works with anyone, any time.
+w: ¿cómo estás? = how are you?
+w: muy bien = very well
+w: ¿y tú? = and you?
+w: gracias = thank you
+r: Two ways to say "you" :: **Tú** is for friends, family and most people your age. **Usted** is polite, for older strangers and formal moments. In Spain, tú is the normal choice almost everywhere. The friendly form usually ends in **-s**: ¿Cómo está**s**? The polite one drops it: ¿Cómo está?
+g: Hola María, ¿cómo [estás|estoy|está]? = Hi Maria, how are you?
+g: Buenos días, señor. ¿Cómo [está|estás|estoy]? = Good morning, sir. How are you?
+g: [Estoy|Estás|Está] muy bien. = I'm very well.
+b: Muy bien, gracias. ¿Y tú? = Very well, thanks. And you?
+b: Hola, ¿qué tal? = Hi, how's it going?
+b: Buenas tardes, ¿cómo está? = Good afternoon, how are you? (polite)
+p: Hola {a}, ¿cómo estás? = Hi {a}, how are you?
+ a: María=Maria; Pablo=Pablo; abuela=Grandma; abuelo=Grandad
+q: ¿Cómo estás? = How are you? >> Muy bien, gracias. ¿Y tú? = Very well, thanks. And you?
+## Names and nice to meet you | Say who you are and ask someone's name
+w: me llamo = my name is // Literally "I call myself".
+w: ¿cómo te llamas? = what's your name?
+w: soy = I am (who you are)
+w: encantad<o/a> = nice to meet you // Literally "enchanted".
+w: este es = this is (a man) // For a woman: esta es.
+w: igualmente = you too, likewise
+r: You can drop "I" and "you" :: The verb already says who. **Soy** is "I am", **eres** is "you are", **es** is "he, she or it is". Adding yo or tú is only for emphasis, like stressing the word in English.
+g: [Soy|Eres|Es] Alex. = I'm Alex.
+g: ¿[Eres|Soy|Es] María? = Are you Maria?
+g: Él [es|soy|eres] mi amigo. = He's my friend.
+b: Hola, me llamo Alex. = Hello, my name is Alex.
+b: Encantad<o/a>. Igualmente. = Nice to meet you. You too.
+b: ¿Y tú, cómo te llamas? = And what's your name?
+p: Este es {a}. = This is {a}.
+ a: mi padre=my dad; mi hermano=my brother; Pablo=Pablo; mi amigo=my friend (a man)
+p: Soy {a}. = I'm {a}.
+ a: Alex=Alex; de Inglaterra=from England; el hermano de Ana=Ana's brother; la amiga de Pablo=Pablo's friend (a woman)
+q: ¿Cómo te llamas? = What's your name? >> Me llamo Alex. ¿Y tú? = My name is Alex. And you?
+q: ¡Encantada! = Nice to meet you! >> ¡Igualmente! = You too!
+## When you're lost | Slow people down and keep the talk in Spanish
+w: no entiendo = I don't understand
+w: más despacio = more slowly
+w: por favor = please
+w: ¿cómo se dice? = how do you say?
+w: otra vez = again
+w: perdona = sorry, excuse me // Polite version: perdone.
+r: One word makes anything negative :: Put **no** in front of the verb. Entiendo is "I understand", **no** entiendo is "I don't understand". There is no "do" or "don't". It works with every verb you'll learn.
+g: [No|Nada|Ni] entiendo. = I don't understand.
+g: Perdona, [no|nada|ni] soy Pablo. = Sorry, I'm not Pablo.
+g: Más [despacio|bien|vez], por favor. = More slowly, please.
+b: Perdona, no entiendo. = Sorry, I don't understand.
+b: Más despacio, por favor. = More slowly, please.
+b: ¿Cómo se dice en español? = How do you say it in Spanish?
+b: Otra vez, por favor. = Again, please.
+p: No {a}. = {a}.
+ a: entiendo=I don't understand; estoy bien=I'm not well; está aquí=He isn't here; sé=I don't know
+q: ¿Entiendes? = Do you understand? >> No, no entiendo. Más despacio, por favor. = No, I don't understand. More slowly, please.
+T: Meeting an aunt | You've just arrived at a family lunch. Your partner's aunt comes to the door. | f
+<: ¡Hola! ¡Bienvenidos! ¿Qué tal? = Hello! Welcome! How's it going?
+>: Muy bien, gracias. ¿Y tú? = Very well, thanks. And you? | Say very well, and ask her back
+<: Muy bien. ¿Cómo te llamas? = Very well. What's your name?
+>: Me llamo Alex. Encantad<o/a>. = My name is Alex. Nice to meet you. | Say your name and that it's nice to meet her
+<: ¡Igualmente! ¿Tienes hambre? ¿Quieres comer algo? = You too! Are you hungry? Do you want to eat something?
+>: Perdona, no entiendo. Más despacio, por favor. = Sorry, I don't understand. More slowly, please. | You didn't catch that. Ask her to slow down
+<: ¿Quieres comida? = Do you want food?
+>: ¡Sí, gracias! = Yes, thank you! | Accept
+# u2 | Ordering | Order food and drink, ask for the bill
+## I'd like a coffee | Ask for what you want
+w: quiero = I want
+w: ¿me pones…? = can I have…? (at a bar) // Literally "do you put me…?" The natural way to order in Spain.
+w: un café con leche = a white coffee
+w: un agua = a water
+w: una cerveza = a beer
+w: y = and
+r: Two words for "a" :: Things are either masculine or feminine: **un** café, **una** cerveza. Most words ending in **-o** take un, most ending in **-a** take una. Learn each thing with its little word attached, as one piece.
+g: Quiero [un|una] café. = I want a coffee.
+g: ¿Me pones [una|un] cerveza? = Can I have a beer?
+g: Quiero [una|un] ensalada. = I want a salad.
+b: ¿Me pones un café con leche, por favor? = Can I have a white coffee, please?
+b: Un café y un agua, por favor. = A coffee and a water, please.
+p: ¿Me pones {a} y {b}? = Can I have {a} and {b}?
+ a: un café=a coffee; un agua=a water; una cerveza=a beer; un té=a tea
+ b: una tortilla=an omelette; un bocadillo=a sandwich; un zumo de naranja=an orange juice; un helado=an ice cream
+p: No quiero {a}. = I don't want {a}.
+ a: café=coffee; azúcar=sugar; leche=milk; vino=wine
+q: ¿Qué te pongo? = What can I get you? >> Un café con leche, por favor. = A white coffee, please.
+q: ¿Quieres azúcar? = Do you want sugar? >> No, gracias. = No, thank you.
+## At a table | Get a table and the menu
+w: una mesa = a table
+w: para dos = for two
+w: la carta = the menu
+w: ¿tenéis…? = do you have…? (to staff or a group)
+w: ¿qué hay? = what is there?
+w: sin = without
+r: There is, there are :: **Hay** (say "eye") covers both "there is" and "there are", and also asks: **¿Hay** una mesa? Is there a table? **Hay** dos mesas. There are two tables. It never changes.
+g: ¿[Hay|Es|Está] una mesa libre? = Is there a free table?
+g: [La|El|Un] carta, por favor. = The menu, please.
+g: Una ensalada [sin|con|para] cebolla. = A salad without onion.
+b: Una mesa para dos, por favor. = A table for two, please.
+b: ¿Qué hay hoy? = What is there today?
+b: Una ensalada sin cebolla, por favor. = A salad without onion, please.
+p: Una mesa para {a}, por favor. = A table for {a}, please.
+ a: dos=two; tres=three; cuatro=four; cinco=five
+p: ¿Tenéis {a}? = Do you have {a}?
+ a: pescado=fish; pollo=chicken; una mesa fuera=a table outside; algo sin carne=something without meat
+q: ¿Cuántos sois? = How many are you? >> Una mesa para dos, por favor. = A table for two, please.
+q: ¿Tenéis pescado? = Do you have fish? >> Sí, tenemos. = Yes, we do.
+## Paying and praising | Say it was lovely and get the bill
+w: la cuenta = the bill
+w: ¿cuánto es? = how much is it?
+w: rico = tasty, delicious // For a "she" food like la tortilla: rica.
+w: estaba = it was (how it tasted, how it felt)
+w: con tarjeta = by card
+w: junto = together
+r: Is and was, for food :: To say how something tastes, use **está**: está rico. Afterwards, **estaba**: **estaba** muy rico, it was delicious. That one swap lets you comment on any meal.
+g: La comida [estaba|está|estoy] muy rica. = The food was delicious.
+g: ¿[Cuánto|Cuándo|Cómo] es? = How much is it?
+g: [Con|Sin|Para] tarjeta, por favor. = By card, please.
+b: La cuenta, por favor. = The bill, please.
+b: ¿Puedo pagar con tarjeta? = Can I pay by card?
+b: ¡Todo estaba muy rico! = Everything was delicious!
+p: {a} estaba {b}. = {a} was {b}.
+ a: El pescado=The fish; El pollo=The chicken; El vino=The wine; El helado=The ice cream
+ b: muy bueno=very good; perfecto=perfect; rico=tasty; muy frío=very cold
+q: ¿Junto o separado? = Together or separately? >> Junto, por favor. = Together, please.
+q: ¿Qué tal la comida? = How was the food? >> ¡Estaba muy rica! = It was delicious!
+T: Tapas bar | You're eating out with one other person. | m
+<: ¡Buenas noches! ¿Cuántos sois? = Good evening! How many are you?
+>: Una mesa para dos, por favor. = A table for two, please. | Ask for a table for two
+<: Muy bien. ¿Qué queréis beber? = Very good. What do you want to drink?
+>: Una cerveza y un agua, por favor. = A beer and a water, please. | Order a beer and a water
+<: ¿Y para comer? = And to eat?
+>: ¿Tenéis pescado? = Do you have fish? | Ask if they have fish
+<: Sí, hoy está muy fresco. = Yes, it's very fresh today.
+>: Perfecto. Un pescado y una ensalada, por favor. = Perfect. A fish and a salad, please. | Order a fish and a salad
+<: ¿Todo bien? = Is everything all right?
+>: Sí, estaba muy rico. ¡La cuenta, por favor! = Yes, it was delicious. The bill, please! | Say it was delicious and ask for the bill
+# u3 | Getting around | Find places and follow directions
+## Where is it? | Ask where anything is
+w: ¿dónde está? = where is?
+w: el baño = the toilet
+w: la estación = the station
+w: el hotel = the hotel
+w: cerca = near
+w: lejos = far
+r: Two verbs for "is" :: Spanish has two. **Es** says what something is: es un hotel. **Está** says where it is or how it feels right now: el hotel **está** cerca. For places on a map, it's always **está**.
+g: ¿Dónde [está|es|hay] la estación? = Where is the station?
+g: [El|La] baño está aquí. = The toilet is here.
+g: El hotel [está|es|hay] lejos. = The hotel is far away.
+b: Perdona, ¿dónde está el baño? = Excuse me, where is the toilet?
+b: ¿Está cerca o lejos? = Is it near or far?
+b: No está lejos. = It isn't far.
+p: ¿Dónde está {a}? = Where is {a}?
+ a: la playa=the beach; la farmacia=the pharmacy; la estación=the station; la parada de autobús=the bus stop; el aeropuerto=the airport
+p: ¿{a} está {b}? = Is {a} {b}?
+ a: La playa=the beach; El hotel=the hotel; El centro=the centre
+ b: cerca=near; lejos=far; por aquí=around here
+q: ¿Dónde está la estación? = Where is the station? >> Está cerca, no está lejos. = It's near, it isn't far.
+## Left, right, straight on | Understand the answer
+w: a la izquierda = on the left
+w: a la derecha = on the right
+w: todo recto = straight on
+w: al lado de = next to
+w: allí = there
+w: luego = then
+r: Two words that merge :: **De** (of, from) plus **el** becomes **del**: al lado **del** hotel. **A** (to) plus **el** becomes **al**: voy **al** hotel. With **la** nothing changes: al lado **de la** farmacia, voy **a la** playa.
+g: Está al lado [del|de la|de el] hotel. = It's next to the hotel.
+g: Está al lado [de la|del|al] farmacia. = It's next to the pharmacy.
+g: Voy [al|a la|del] centro. = I'm going to the centre.
+b: Todo recto y luego a la izquierda. = Straight on and then left.
+b: Está al lado de la farmacia. = It's next to the pharmacy.
+p: {a} y luego {b}. = {a} and then {b}.
+ a: Todo recto=Straight on; A la izquierda=Left; A la derecha=Right
+ b: a la derecha=right; a la izquierda=left; todo recto=straight on
+p: Está al lado {a}. = It's next to {a}.
+ a: del hotel=the hotel; de la playa=the beach; de la estación=the station; del supermercado=the supermarket
+q: ¿Dónde está la farmacia? = Where is the pharmacy? >> Todo recto y luego a la derecha. = Straight on and then right.
+## Taxis and tickets | Get yourself somewhere
+w: un billete = a ticket
+w: para = for, to (a place)
+w: voy a = I'm going to
+w: ¿cuándo? = when?
+w: sale = it leaves
+w: el autobús = the bus
+r: Who's going :: The ending tells you who: **voy** I go, **vas** you go, **va** he, she or it goes, **vamos** we go, **vais** you all go (Spain), **van** they go. **¡Vamos!** on its own is "Let's go!"
+g: [Voy|Vas|Va] al hotel. = I'm going to the hotel.
+g: ¿Adónde [vas|voy|va]? = Where are you going?
+g: ¡[Vamos|Voy|Van] a la playa! = Let's go to the beach!
+b: Un billete para Madrid, por favor. = A ticket to Madrid, please.
+b: ¿Cuándo sale el autobús? = When does the bus leave?
+b: Aquí está bien, gracias. = Here is fine, thank you. (stopping a taxi)
+p: Voy {a}. = I'm going {a}.
+ a: a la playa=to the beach; al centro=to the centre; al aeropuerto=to the airport; a casa=home; a la estación=to the station
+p: ¿Cuándo sale {a}? = When does {a} leave?
+ a: el autobús=the bus; el barco=the boat; el tren=the train; el avión=the plane
+q: ¿Adónde vamos? = Where are we going? >> Al aeropuerto, por favor. = To the airport, please.
+q: ¿Cuándo sale el tren? = When does the train leave? >> ¡Sale ahora! = It's leaving now!
+T: Lost in town | You stop someone in the street. | f
+>: Perdona, ¿dónde está la estación? = Excuse me, where is the station? | Get her attention and ask where the station is
+<: ¿La estación? Todo recto y luego a la izquierda. = The station? Straight on and then left.
+>: ¿Está lejos? = Is it far? | Ask if it's far
+<: No, está cerca. Al lado del hotel. = No, it's near. Next to the hotel.
+>: Muchas gracias. = Thank you very much. | Thank her
+<: ¿Adónde vas? = Where are you going?
+>: Voy al aeropuerto. = I'm going to the airport. | Say you're going to the airport
+<: Ah, ¡buen viaje! = Ah, have a good trip!
+# u4 | Family | Talk about who's who
+## This is my family | Introduce and ask about relatives
+w: mi madre = my mum
+w: mi padre = my dad
+w: mi hermano = my brother
+w: mi hermana = my sister
+w: la familia = the family
+w: mis padres = my parents // Looks like "fathers", means parents.
+r: My, your, his :: **Mi** my, **tu** your, **su** his or her, **nuestro / nuestra** our. Add **-s** for more than one: **mis** padres, **tus** hermanos. To be clear about whose, say "of": la madre **de** Pablo, Pablo's mum.
+g: [Mi|Mis|Me] madre está aquí. = My mum is here.
+g: ¿Dónde están [tus|tu|te] padres? = Where are your parents?
+g: [Su|Sus|Se] hermana es muy simpática. = His sister is very nice.
+b: Esta es mi familia. = This is my family.
+b: Este es mi hermano. = This is my brother.
+b: ¿Cómo está tu madre? = How is your mum?
+p: ¿Cómo está {a}? = How is {a}?
+ a: tu madre=your mum; tu padre=your dad; tu hermana=your sister; la abuela=Grandma; el abuelo=Grandad
+p: Esta es {a}. = This is {a}.
+ a: mi hermana=my sister; su madre=her mum; nuestra abuela=our grandma; mi tía=my aunt
+q: ¿Cómo está tu madre? = How is your mum? >> Está muy bien, gracias. = She's very well, thank you.
+q: ¿Quién es? = Who is he? >> Es mi hermano. = He's my brother.
+## Do you have children? | Say who you have
+w: tengo = I have
+w: tienes = you have
+w: hijos = children (sons and daughters)
+w: un hijo = a son
+w: una hija = a daughter
+w: solo = only
+r: Have :: **Tengo** I have, **tienes** you have, **tiene** he or she has, **tenemos** we have, **tenéis** you all have, **tienen** they have. Learn this one well. It also does age, hunger and thirst later on.
+g: [Tengo|Tienes|Tiene] un hermano. = I have a brother.
+g: ¿[Tienes|Tengo|Tienen] hijos? = Do you have children?
+g: María [tiene|tengo|tienes] una hija. = Maria has a daughter.
+g: [Tenemos|Tengo|Tienen] dos hijos. = We have two children.
+b: ¿Tienes hermanos? = Do you have brothers and sisters?
+b: Solo tengo una hermana. = I only have one sister.
+b: No tengo hijos. = I don't have children.
+p: {a} {b}. = {a} {b}.
+ a: Tengo=I have; Tenemos=We have; Tienen=They have; No tengo=I don't have
+ b: dos hijos=two children; una hija=a daughter; un hijo=a son; una familia grande=a big family
+q: ¿Tienes hermanos? = Do you have brothers and sisters? >> Sí, tengo un hermano. = Yes, I have a brother.
+q: ¿Tenéis hijos? = Do you two have children? >> No, no tenemos hijos. = No, we don't have children.
+## What are they like? | Describe people warmly
+w: simpático, simpática = nice, friendly (a man, a woman)
+w: mayor = older
+w: pequeño, pequeña = small, little (a man, a woman)
+w: guapo, guapa = good-looking (a man, a woman)
+w: vive = he lives, she lives
+w: muy = very
+r: Descriptions match :: A man is simpátic**o**, a woman simpátic**a**, several people simpátic**os** or simpátic**as**. Words ending in **-e** or a consonant don't change for he or she: grande, mayor. The description usually comes after the thing: una familia **grande**.
+g: Mi hermana es muy [simpática|simpático|simpáticos]. = My sister is very nice.
+g: Mi hermano es [guapo|guapa|guapos]. = My brother is good-looking.
+g: Mis padres son muy [simpáticos|simpático|simpática]. = My parents are very nice.
+b: Tu abuela es muy simpática. = Your grandma is very nice.
+b: Mi hermano vive en Londres. = My brother lives in London.
+p: {a} es muy {b}. = {a} is very {b}.
+ a: Tu madre=Your mum; Su hija=Her daughter; Mi tía=My aunt
+ b: simpática=nice; guapa=good-looking; divertida=funny
+p: {a} vive {b}. = {a} lives {b}.
+ a: Mi hermano=My brother; Su padre=His dad; Nuestro hijo=Our son
+ b: en Inglaterra=in England; aquí=here; en España=in Spain; cerca=nearby
+q: ¿Dónde vive tu hermana? = Where does your sister live? >> Vive en Inglaterra. = She lives in England.
+T: Looking at photos | A grandmother is asking about the photos on your phone. | f
+<: ¿Quién es esta? = Who is this?
+>: Es mi hermana. = She's my sister. | Say she's your sister
+<: ¡Qué guapa! ¿Dónde vive? = How pretty! Where does she live?
+>: Vive en Inglaterra. = She lives in England. | Say she lives in England
+<: ¿Tiene hijos? = Does she have children?
+>: Sí, tiene una hija. = Yes, she has a daughter. | Say yes, a daughter
+<: ¡Qué bien! Y tus padres, ¿cómo están? = How lovely! And your parents, how are they?
+>: Están muy bien, gracias. = They're very well, thank you. | Say they're very well
+# u5 | I want to, I can, I have to | Say almost anything with three small verbs
+## I want to… | Join two verbs together
+w: quiero ir = I want to go
+w: comer = to eat
+w: beber = to drink
+w: ver = to see
+w: hacer = to do, to make
+w: algo = something
+r: The easiest trick in Spanish :: **Quiero** plus any verb straight from the dictionary: quiero **ir**, quiero **comer**, quiero **ver**. The second verb never changes. Dictionary verbs end in **-ar, -er or -ir**, so you can spot them. One pattern, thousands of sentences.
+g: Quiero [ir|voy|vas] a la playa. = I want to go to the beach.
+g: ¿Quieres [comer|comes|como] algo? = Do you want to eat something?
+g: ¿Qué [quieres|quiero|quiere] hacer? = What do you want to do?
+b: Quiero comer algo. = I want to eat something.
+b: No quiero ir a casa. = I don't want to go home.
+b: ¿Quieres beber algo? = Do you want to drink something?
+p: Quiero {a}. = I want to {a}.
+ a: ir a la playa=go to the beach; comer pescado=eat fish; beber agua=drink water; ver a mi familia=see my family; aprender español=learn Spanish
+p: No quiero {a}. = I don't want to {a}.
+ a: comer ahora=eat now; ir lejos=go far; beber más vino=drink more wine; salir=go out
+q: ¿Qué quieres hacer? = What do you want to do? >> Quiero ir a la playa. = I want to go to the beach.
+q: ¿Quieres comer algo? = Do you want to eat something? >> Ahora no, gracias. = Not now, thank you.
+## Can I? Can you? | Ask permission and favours
+w: puedo = I can, can I
+w: puedes = you can, can you
+w: ayudarme = to help me
+w: sentarme = to sit (myself) down
+w: aquí = here
+w: claro = of course
+r: Same trick, new verb :: Swap quiero for **puedo** and you can ask for anything: **¿Puedo** sentarme? Can I sit? **¿Puedes** ayudarme? Can you help me? "Me" hooks onto the end of the verb: ayudar + me. With strangers, say **¿Puede…?**
+g: ¿[Puedo|Puedes|Puede] sentarme aquí? = Can I sit here?
+g: ¿[Puedes|Puedo|Podemos] ayudarme? = Can you help me?
+g: No puedo [ir|voy|va]. = I can't go.
+b: ¿Puede ayudarme, por favor? = Can you help me, please? (polite)
+b: ¿Puedo sentarme aquí? = Can I sit here?
+b: Hoy no puedo venir. = I can't come today.
+p: ¿Puedo {a}? = Can I {a}?
+ a: sentarme aquí=sit here; ver la carta=see the menu; tomar un agua=have a water; pagar con tarjeta=pay by card; ir contigo=go with you
+p: ¿Puedes {a}? = Can you {a}?
+ a: ayudarme=help me; hablar más despacio=speak more slowly; venir mañana=come tomorrow; repetir=repeat that
+q: ¿Puedo sentarme aquí? = Can I sit here? >> ¡Claro! = Of course!
+q: ¿Puedes venir mañana? = Can you come tomorrow? >> Lo siento, no puedo. = Sorry, I can't.
+## I have to | Say what must happen
+w: tengo que = I have to
+w: irme = to leave (myself)
+w: comprar = to buy
+w: ahora = now
+w: pronto = soon, early
+w: el trabajo = work
+r: Have to :: English says "I have **to**", Spanish says **tengo que**. Same idea, same place: **tengo que** ir, I have to go. Change tengo for the person: **tienes que** you have to, **tenemos que** we have to. For friendly advice, **deberías** is "you should".
+g: [Tengo|Tienes|Tenemos] que irme ahora. = I have to leave now.
+g: [Tenemos|Tengo|Tienen] que salir pronto. = We have to leave early.
+g: ¿Tienes [que|de|a] ir al trabajo? = Do you have to go to work?
+b: Tengo que ir al trabajo. = I have to go to work.
+b: ¿Tenemos que salir ahora? = Do we have to leave now?
+b: No quiero llegar tarde. = I don't want to be late.
+p: Tengo que {a}. = I have to {a}.
+ a: irme pronto=leave early; comprar agua=buy water; ir a casa=go home; comer algo=eat something; encontrar el hotel=find the hotel
+p: {a} ir al centro. = {a} go to the centre.
+ a: Quiero=I want to; Puedo=I can; Tengo que=I have to; No quiero=I don't want to; No puedo=I can't
+q: ¿Tienes que irte? = Do you have to leave? >> Sí, tengo que ir al trabajo. = Yes, I have to go to work.
+T: Making a plan | A cousin wants to spend the day with you. | m
+<: Bueno, ¿qué quieres hacer hoy? = So, what do you want to do today?
+>: Quiero ir a la playa. = I want to go to the beach. | Say you want to go to the beach
+<: ¡Genial! ¿Quieres comer primero? = Great! Do you want to eat first?
+>: Sí, quiero comer algo. = Yes, I want to eat something. | Say yes, you want to eat something
+<: ¿Puedes quedarte hasta la noche? = Can you stay until tonight?
+>: No, tengo que irme pronto. = No, I have to leave early. | Say no, you have to leave early
+<: ¡Qué pena! ¿Puedes venir mañana? = What a shame! Can you come tomorrow?
+>: ¡Claro! ¿Vamos ahora? = Of course! Shall we go now? | Say of course, and suggest going now
+# u6 | Small talk | Chat about where you're from, work and Spanish itself
+## Where are you from? | Trade the basics
+w: ¿de dónde eres? = where are you from?
+w: soy de = I'm from
+w: Inglaterra = England
+w: vivo en = I live in
+w: la primera vez = the first time
+w: pero = but
+r: From and in :: **De** is "from" and "of": soy **de** Inglaterra. **En** is "in", "on" and "at": vivo **en** Londres, estoy **en** el hotel. Where you're from uses **soy**. Where you are right now uses **estoy**.
+g: [Soy|Estoy|Tengo] de Inglaterra. = I'm from England.
+g: Vivo [en|de|a] Londres. = I live in London.
+g: [Estoy|Soy|Hay] en el hotel. = I'm at the hotel.
+b: Soy de Inglaterra, pero vivo aquí. = I'm from England, but I live here.
+b: Es mi primera vez en España. = It's my first time in Spain.
+b: Estoy en un hotel cerca de la playa. = I'm in a hotel near the beach.
+p: Soy de {a}, pero vivo {b}. = I'm from {a}, but I live {b}.
+ a: Inglaterra=England; Irlanda=Ireland; Escocia=Scotland; Mánchester=Manchester
+ b: en Londres=in London; en España=in Spain; aquí=here; cerca del mar=near the sea
+q: ¿De dónde eres? = Where are you from? >> Soy de Inglaterra. ¿Y tú? = I'm from England. And you?
+q: ¿Dónde vives? = Where do you live? >> Vivo en Londres. = I live in London.
+## Do you speak Spanish? | Talk about your Spanish
+w: hablo = I speak
+w: un poco = a little
+w: español = Spanish
+w: inglés = English
+w: estoy aprendiendo = I'm learning
+w: todavía = still, yet
+r: The three verb families :: Verbs in **-ar** go habl**o**, habl**as**, habl**a**, habl**amos**, habl**áis**, habl**an**. Verbs in **-er** and **-ir** swap the a for e: com**o**, com**es**, com**e**. "I" nearly always ends in **-o**: hablo, como, vivo, quiero, tengo.
+g: ¿[Hablas|Hablo|Habla] inglés? = Do you speak English?
+g: [Hablo|Hablas|Hablamos] un poco de español. = I speak a little Spanish.
+g: Mi madre no [habla|hablo|hablas] español. = My mum doesn't speak Spanish.
+b: Hablo un poco de español. = I speak a little Spanish.
+b: Todavía no hablo bien. = I don't speak well yet.
+b: ¿Habla inglés? = Do you speak English? (polite)
+b: Estoy aprendiendo español para viajar. = I'm learning Spanish to travel.
+p: {a} un poco de {b}. = {a} a little {b}.
+ a: Hablo=I speak; Habla=She speaks; Entiendo=I understand; Hablamos=We speak
+ b: español=Spanish; inglés=English; griego=Greek; francés=French
+q: ¿Hablas español? = Do you speak Spanish? >> Un poco. Todavía estoy aprendiendo. = A little. I'm still learning.
+q: ¿Por qué aprendes español? = Why are you learning Spanish? >> Para viajar y para mi familia. = To travel and for my family.
+## Likes and work | Find something in common
+w: me gusta = I like (one thing, or doing something) // Literally "it pleases me".
+w: me gustan = I like (several things)
+w: trabajo en = I work in
+w: ¿a qué te dedicas? = what do you do for work?
+w: me encanta = I love (a thing) // Literally "it enchants me".
+w: también = also, too
+r: "It pleases me" :: Spanish turns liking round: the thing does the pleasing. **Me** gusta España is "Spain pleases me". Change the little word to change who: **te** gusta you like, **le** gusta he or she likes. For several things, **gustan**. For doing something, always **gusta**: me gusta viajar.
+g: Me [gusta|gustan|gusto] España. = I like Spain.
+g: Me [gustan|gusta|gustas] los perros. = I like dogs.
+g: ¿[Te|Me|Le] gusta el pescado? = Do you like fish?
+b: Me encanta el mar. = I love the sea.
+b: No me gusta el café. = I don't like coffee.
+b: Trabajo en Londres. = I work in London.
+p: Me gusta {a}. = I like {a}.
+ a: España=Spain; la música=music; el fútbol=football; la comida de aquí=the food here; el sol=the sun
+p: ¿Te gusta {a}? = Do you like {a}?
+ a: viajar=travelling; cocinar=cooking; bailar=dancing; leer=reading
+q: ¿Te gusta España? = Do you like Spain? >> ¡Sí, me encanta! = Yes, I love it!
+q: ¿A qué te dedicas? = What do you do for work? >> Trabajo en una oficina. ¿Y tú? = I work in an office. And you?
+T: On the train | The person beside you starts chatting. | f
+<: ¡Qué bonito es el mar! ¿De dónde eres? = How pretty the sea is! Where are you from?
+>: Soy de Inglaterra. ¿Y tú? = I'm from England. And you? | Say where you're from and ask back
+<: De Valencia. ¡Hablas muy bien español! = From Valencia. You speak very good Spanish!
+>: Gracias, hablo un poco. Todavía estoy aprendiendo. = Thank you, I speak a little. I'm still learning. | Thank her, say a little, you're still learning
+<: ¡Muy bien! ¿Te gusta España? = Very good! Do you like Spain?
+>: ¡Sí, me encanta! = Yes, I love it! | Say you love it
+<: ¿Y a qué te dedicas? = And what do you do for work?
+>: Trabajo en Londres. = I work in London. | Say you work in London
+# u7 | Around the table | Hold your own at a family meal
+## Hungry and thirsty | Say how you feel
+w: tengo hambre = I'm hungry // Literally "I have hunger".
+w: tengo sed = I'm thirsty
+w: estoy llen<o/a> = I'm full
+w: estoy cansad<o/a> = I'm tired
+w: tengo calor = I'm hot
+w: un poco más = a little more
+r: You "have" hunger :: English uses "I am". Spanish uses **tengo** for hunger, thirst, heat, cold and age: tengo **hambre**, tengo **sed**, tengo **calor**, tengo **frío**, tengo **treinta años**. Being tired or full uses **estoy**, and changes for a man or a woman.
+g: [Tengo|Estoy|Soy] mucha hambre. = I'm very hungry.
+g: ¿[Tienes|Eres|Estás] sed? = Are you thirsty?
+g: No más, gracias. [Estoy|Tengo|Soy] llen<o/a>. = No more, thank you. I'm full.
+b: Tengo hambre. ¿Qué hay para comer? = I'm hungry. What is there to eat?
+b: Un poco más, por favor. = A little more, please.
+b: Gracias, estoy llen<o/a>. = Thank you, I'm full.
+p: {a}, quiero {b}. = {a}, I want {b}.
+ a: Tengo sed=I'm thirsty; Tengo calor=I'm hot; Estoy cansad<o/a>=I'm tired
+ b: un agua=a water; un café con hielo=an iced coffee; sentarme=to sit down; ir a casa=to go home
+q: ¿Tienes hambre? = Are you hungry? >> ¡Sí, tengo mucha hambre! = Yes, I'm very hungry!
+q: ¿Un poco más? = A little more? >> No, gracias, estoy llen<o/a>. = No, thank you, I'm full.
+## Pass the bread | Ask for things and offer them
+w: ¿me pasas…? = can you pass me…?
+w: el pan = the bread
+w: la sal = the salt
+w: toma = here you go, take it
+w: ¿quieres más? = do you want more?
+w: ven = come (here)
+r: Little words jump to the front :: "Pass me the bread" as a request is **¿Me pasas el pan?** The **me** comes before the verb. The same goes for "it": **lo** quiero I want it, **la** quiero for a "she" thing. In a straight order it hooks onto the end: pása**me**, pass me.
+g: ¿[Me|Mi|Yo] pasas la sal? = Can you pass me the salt?
+g: ¿El pan? [Lo|La|Le] quiero. = The bread? I want it.
+g: ¿La sal? [La|Lo|Le] tengo aquí. = The salt? I have it here.
+b: ¿Me pasas el pan, por favor? = Can you pass me the bread, please?
+b: Toma, come un poco más. = Here you go, eat a little more.
+b: ¡Ven, siéntate con nosotros! = Come, sit with us!
+p: ¿Me pasas {a}? = Can you pass me {a}?
+ a: la sal=the salt; el agua=the water; un tenedor=a fork; el queso=the cheese; la ensalada=the salad
+p: ¿Quieres {a}? = Do you want {a}?
+ a: un poco de vino=a little wine; más pan=more bread; carne=meat; un poco más=a little more
+q: ¿Me pasas la sal? = Can you pass me the salt? >> Toma. = Here you go.
+q: ¿Quieres un poco de vino? = Do you want a little wine? >> Sí, un poco, gracias. = Yes, a little, thank you.
+## Cheers and compliments | Be the guest everyone likes
+w: salud = cheers // Literally "health". Also what you say after a sneeze.
+w: que aproveche = enjoy your meal // You can say it to strangers eating in a restaurant too.
+w: cocinas = you cook
+w: riquísimo = absolutely delicious
+w: ¿te ayudo? = shall I help you?
+w: ¡qué rico! = how delicious!
+r: ¡Qué…! for every reaction :: **Qué** plus a describing word is the all-purpose reaction: **¡Qué rico!** how delicious, **¡Qué bonito!** how pretty, **¡Qué pena!** what a shame, **¡Qué bien!** how great. And **-ísimo** makes anything extreme: rico, riqu**ísimo**.
+g: ¡[Qué|Como|Muy] rico! = How delicious!
+g: ¡[Cocinas|Cocino|Cocina] muy bien! = You cook very well!
+g: ¡[Buen|Buena|Bien] viaje! = Have a good trip!
+b: ¡Está riquísimo! = It's absolutely delicious!
+b: ¡Cocinas muy bien! = You cook very well!
+b: ¿Te ayudo en la cocina? = Shall I help you in the kitchen?
+p: ¡{a}! = {a}!
+ a: Feliz cumpleaños=Happy birthday; Buenas noches=Good night; Buena suerte=Good luck; Buenas vacaciones=Have a good holiday; Feliz Navidad=Merry Christmas
+p: ¿{a}? = Shall I {a}?
+ a: Te ayudo=help you; Traigo vino=bring wine; Lavo los platos=wash the plates; Hago café=make coffee
+q: ¿Te gusta la comida? = Do you like the food? >> ¡Está riquísima! Cocinas muy bien. = It's absolutely delicious! You cook very well.
+q: ¡Salud! = Cheers! >> ¡Salud! = Cheers!
+T: Sunday lunch | The abuela won't let you leave hungry. | f
+<: ¡Ven, siéntate! ¿Tienes hambre? = Come, sit! Are you hungry?
+>: ¡Sí, tengo mucha hambre! = Yes, I'm very hungry! | Say you're very hungry
+<: ¡Toma, toma! ¿Te gusta? = Here, take it! Do you like it?
+>: ¡Está riquísimo! Cocinas muy bien. = It's absolutely delicious! You cook very well. | Praise the food and her cooking
+<: ¿Un poco más? = A little more?
+>: Gracias, estoy llen<o/a>. = Thank you, I'm full. | Thank her, you're full
+<: ¡Pero no has comido nada! = But you've eaten nothing!
+>: Un poco más, por favor. = A little more, please. | Give in. Ask for a little more
+<: ¡Muy bien! ¡Salud! = Very good! Cheers!
+>: ¡Salud! = Cheers! | Toast back
+# u8 | Numbers, shopping, time | Prices, quantities and what time it is
+## Counting to ten and beyond | Recognise numbers at speed
+w: uno, dos, tres = one, two, three
+w: cuatro, cinco, seis = four, five, six
+w: siete, ocho, nueve = seven, eight, nine
+w: diez, once, doce = ten, eleven, twelve
+w: veinte = twenty
+w: cincuenta = fifty
+r: Build the rest :: 13 trece, 14 catorce, 15 quince, then "ten and six": **dieciséis**, diecisiete, dieciocho, diecinueve. The twenties run together: **veinticinco**. From 30 on, use **y**: treinta y cinco. Tens: treinta 30, cuarenta 40, cincuenta 50, sesenta 60, setenta 70, ochenta 80, noventa 90, **cien** 100. Watch **sesenta** and **setenta**.
+g: Treinta [y|e|con] cinco. = Thirty-five.
+g: Son [sesenta|setenta] euros. = It's sixty euros.
+g: Son [quince|cincuenta|cinco] euros. = It's fifteen euros.
+b: Son veinticinco euros. = It's twenty-five euros.
+b: ¿Cincuenta euros? ¡Qué caro! = Fifty euros? How expensive!
+p: Son {a} euros. = It's {a} euros.
+ a: tres=three; siete=seven; doce=twelve; quince=fifteen; veintidós=twenty-two; treinta=thirty; cuarenta y cinco=forty-five; sesenta=sixty; setenta=seventy; cien=a hundred
+q: ¿Cuánto es? = How much is it? >> Son quince euros. = It's fifteen euros.
+## At the shop | Buy what you came for
+w: busco = I'm looking for
+w: caro = expensive
+w: barato = cheap
+w: este, esta = this one (a "he" thing, a "she" thing)
+w: un kilo de = a kilo of
+w: me lo llevo = I'll take it
+r: More and less :: **Más** plus a word is "-er": más **barato** cheaper, más **grande** bigger, más **pequeño** smaller. Add **que** for "than": más barato **que** este. There are only a few odd ones: **mejor** better, **peor** worse.
+g: ¿Tenéis algo más [barato|barata|baratos]? = Do you have anything cheaper?
+g: Este es más grande [que|de|como] ese. = This one is bigger than that one.
+g: Es muy [caro|cara|caros], no lo quiero. = It's very expensive, I don't want it.
+b: Busco un regalo para mi madre. = I'm looking for a present for my mum.
+b: ¿Tienes algo más barato? = Do you have anything cheaper?
+b: Vale, me lo llevo. = OK, I'll take it.
+p: Busco {a}. = I'm looking for {a}.
+ a: un regalo=a present; una farmacia=a pharmacy; un supermercado=a supermarket; un bolso=a handbag; la casa de Pablo=Pablo's house
+p: Un kilo de {a}, por favor. = A kilo of {a}, please.
+ a: tomates=tomatoes; naranjas=oranges; patatas=potatoes; manzanas=apples
+p: ¿Tienes algo más {a}? = Do you have anything {a}?
+ a: barato=cheaper; grande=bigger; pequeño=smaller
+q: ¿Te puedo ayudar? = Can I help you? >> Sí, busco un regalo. = Yes, I'm looking for a present.
+q: Son treinta euros. = It's thirty euros. >> Vale, me lo llevo. = OK, I'll take it.
+## What time? | Tell the time and fix a time
+w: ¿qué hora es? = what time is it?
+w: a las = at (a time)
+w: y media = half past
+w: de la mañana = in the morning (after a time)
+w: de la tarde = in the afternoon, evening (after a time)
+w: abre = it opens
+r: At three, at half past :: **A las** plus the number gives "at": a las tres, a las cinco. One o'clock is **a la una**. Then add **y media** half past, **y cuarto** quarter past, **menos cuarto** quarter to. To say what time it is: **son las** tres, but **es la** una.
+g: A [las|la|los] tres. = At three o'clock.
+g: A las cinco y [media|medio|cuarto]. = At half past five.
+g: A [la|las|el] una. = At one o'clock.
+b: ¿A qué hora abre la farmacia? = What time does the pharmacy open?
+b: A las ocho de la mañana. = At eight in the morning.
+b: ¿A qué hora comemos? = What time are we eating?
+p: A las {a} {b}. = At {a} {b}.
+ a: siete=seven; ocho y media=half past eight; seis y cuarto=quarter past six
+ b: de la mañana=in the morning; de la tarde=in the evening
+p: ¿A qué hora {a}? = What time {a}?
+ a: abre=does it open; cierra=does it close; salimos=are we leaving; comemos=are we eating; vienes=are you coming
+q: ¿A qué hora salimos? = What time are we leaving? >> A las nueve de la mañana. = At nine in the morning.
+q: ¿Qué hora es? = What time is it? >> Son las cinco y media. = It's half past five.
+T: A present for Mum | You're in a small gift shop. | f
+<: ¡Buenos días! ¿Te puedo ayudar? = Good morning! Can I help you?
+>: Sí, busco un regalo para mi madre. = Yes, I'm looking for a present for my mum. | Say you're looking for a present for your mum
+<: ¿Te gusta este? = Do you like this one?
+>: Es muy bonito. ¿Cuánto es? = It's very pretty. How much is it? | Say it's pretty and ask the price
+<: Son cuarenta y cinco euros. = It's forty-five euros.
+>: ¿Tienes algo más barato? = Do you have anything cheaper? | Ask for something cheaper
+<: Este cuesta veinte euros. = This one costs twenty euros.
+>: Vale, me lo llevo. = OK, I'll take it. | Say you'll take it
+<: ¡Perfecto! ¿Con tarjeta o en efectivo? = Perfect! Card or cash?
+>: Con tarjeta, por favor. = By card, please. | Pay by card
+# u9 | Plans | Talk about tomorrow
+## I'm going to | Turn any verb into the future
+w: voy a = I'm going to
+w: mañana = tomorrow, morning
+w: te llamo = I'll call you
+w: esta noche = tonight
+w: quizás = maybe
+w: quedarme = to stay
+r: The future you already know :: Exactly like English "going to": **voy a** comer, I'm going to eat. **Vas a**, **va a**, **vamos a**, **vais a**, **van a**, then any dictionary verb. That's all the future you need for months.
+g: Mañana [voy|vas|va] a ir a la playa. = Tomorrow I'm going to go to the beach.
+g: ¿Qué [vas|voy|va] a hacer mañana? = What are you going to do tomorrow?
+g: Vamos [a|de|que] comer juntos esta noche. = We're going to eat together tonight.
+b: Voy a venir mañana por la mañana. = I'm going to come tomorrow morning.
+b: Mañana no voy a trabajar. = I'm not going to work tomorrow.
+b: Te llamo esta noche. = I'll call you tonight.
+p: Mañana voy a {a}. = Tomorrow I'm going to {a}.
+ a: ir a Madrid=go to Madrid; ver a mi hermano=see my brother; comer en un restaurante=eat at a restaurant; quedarme en casa=stay at home; cocinar=cook
+p: No voy a {a}. = I'm not going to {a}.
+ a: llegar tarde=be late; venir hoy=come today; comer mucho=eat much; olvidarlo=forget it
+q: ¿Qué vas a hacer mañana? = What are you going to do tomorrow? >> Voy a ir a la playa. = I'm going to go to the beach.
+q: ¿Vienes esta noche? = Are you coming tonight? >> Quizás. Te llamo. = Maybe. I'll call you.
+## Let's | Suggest and agree
+w: ¿vamos a…? = shall we go to…?
+w: ¿qué te parece? = what do you think? // Literally "how does it seem to you?"
+w: buena idea = good idea
+w: hasta luego = see you later
+w: con nosotros = with us
+w: el sábado = on Saturday
+r: Days without "on" :: Spanish uses just "the": **el sábado** on Saturday, **el viernes** on Friday. For "every Saturday", **los sábados**. The week: lunes, martes, miércoles, jueves, viernes, sábado, domingo. No capital letters.
+g: ¿Vamos [a|en|de] tomar un café? = Shall we go for a coffee?
+g: Te veo [el|en|a] sábado. = I'll see you on Saturday.
+g: [Los|El|La] domingos comemos juntos. = On Sundays we eat together.
+b: ¿Vamos a tomar un café? = Shall we go for a coffee?
+b: ¡Buena idea! ¿A qué hora? = Good idea! What time?
+b: ¿Quieres venir con nosotros? = Do you want to come with us?
+p: ¿Vamos {a} {b}? = Shall we go {a} {b}?
+ a: a comer=for food; a nadar=swimming; al cine=to the cinema; a dar un paseo=for a walk
+ b: el sábado=on Saturday; mañana=tomorrow; esta tarde=this afternoon; el domingo=on Sunday
+q: ¿Tomamos un café? = Shall we have a coffee? >> ¡Buena idea! Vamos. = Good idea! Let's go.
+q: ¿Vamos a la playa el sábado? = Shall we go to the beach on Saturday? >> El sábado no puedo. ¿El domingo? = I can't on Saturday. On Sunday?
+## Weather and feelings about it | Decide the day
+w: hace calor = it's hot // Literally "it makes heat".
+w: hace frío = it's cold
+w: llueve = it rains, it's raining
+w: si = if // No accent. Sí with an accent is yes.
+w: mejor = better
+w: hoy = today
+r: If this, then that :: **Si** is "if", and the rest is what you know: **Si llueve, nos quedamos en casa.** If it rains, we stay at home. Two short pieces and you've made a grown-up sentence.
+g: [Si|Sí|Que] llueve, me quedo en casa. = If it rains, I'll stay at home.
+g: Hoy [hace|es|está] calor. = Today it's hot.
+g: Si hace calor, [vamos|voy|van] a la playa. = If it's hot, we'll go to the beach.
+b: ¡Hoy hace mucho calor! = It's very hot today!
+b: Si llueve, nos quedamos en casa. = If it rains, we'll stay at home.
+b: Mejor vamos mañana. = Better if we go tomorrow.
+p: Si {a}, {b}. = If {a}, {b}.
+ a: llueve=it rains; hace calor=it's hot; hace frío=it's cold; puedo=I can
+ b: me quedo en casa=I'll stay at home; voy a la playa=I'll go to the beach; voy con vosotros=I'll go with you; te llamo=I'll call you
+q: ¿Qué tiempo hace? = What's the weather like? >> ¡Hace mucho calor! = It's very hot!
+q: ¿Vamos a la playa? = Shall we go to the beach? >> Si no llueve, ¡vamos! = If it doesn't rain, let's go!
+T: The weekend | A friend rings to make plans. | m
+<: ¡Hola! ¿Qué vas a hacer el sábado? = Hi! What are you going to do on Saturday?
+>: ¡Hola! Quizás voy a la playa. = Hi! Maybe I'll go to the beach. | Say hi, and maybe you'll go to the beach
+<: ¡El sábado va a llover! ¿Vamos a cenar? = It's going to rain on Saturday! Shall we go for dinner?
+>: ¡Buena idea! ¿A qué hora? = Good idea! What time? | Agree and ask what time
+<: ¿A las ocho? Viene también Elena. = At eight? Elena's coming too.
+>: A las ocho y media, si puedes. = At half past eight, if you can. | Suggest half past eight, if he can
+<: Sin problema. ¿Sabes dónde está el restaurante? = No problem. Do you know where the restaurant is?
+>: No, no sé. ¿Está en el centro? = No, I don't know. Is it in the centre? | Say you don't know, and ask if it's in the centre
+<: Sí, al lado de la estación. ¡Hasta luego! = Yes, next to the station. See you!
+>: ¡Hasta el sábado! = See you on Saturday! | Say see you on Saturday
+# u10 | What happened | Tell people about your day
+## I went, I ate, I saw | The past in small pieces
+w: fui = I went
+w: comí = I ate
+w: vi = I saw
+w: bebí = I drank
+w: ayer = yesterday
+w: hice = I did, I made
+r: Past endings :: Verbs in -er and -ir go com**í** I ate, com**iste** you ate, com**ió** he or she ate, com**imos** we ate, com**ieron** they ate. Verbs in -ar go habl**é**, habl**aste**, habl**ó**, habl**amos**, habl**aron**. **Fui, fuiste, fue, fuimos** (went) is a one-off worth learning by heart.
+g: Ayer [fui|fuiste|voy] a la playa. = Yesterday I went to the beach.
+g: ¿Qué [hiciste|hice|haces] ayer? = What did you do yesterday?
+g: [Comimos|Comí|Comió] en un restaurante. = We ate at a restaurant.
+g: María [vio|vi|viste] a su madre. = Maria saw her mum.
+b: Ayer fui al centro. = Yesterday I went to the centre.
+b: Comimos pescado y bebimos vino. = We ate fish and drank wine.
+b: No vi a Pablo. = I didn't see Pablo.
+p: Ayer {a}. = Yesterday {a}.
+ a: fui a la playa=I went to the beach; comí mucho=I ate a lot; vi a la abuela=I saw Grandma; fuimos a nadar=we went swimming; vimos a nuestros amigos=we saw our friends
+p: ¿{a} en el bar? = {a} at the bar?
+ a: Comiste=Did you eat; Bebiste vino=Did you drink wine; Viste a María=Did you see Maria
+q: ¿Qué hiciste ayer? = What did you do yesterday? >> Fui a la playa y comí pescado. = I went to the beach and ate fish.
+## How was it? | Give your opinion of things
+w: ¿qué tal fue? = how was it?
+w: lo pasé genial = I had a great time
+w: bonito = pretty, lovely
+w: llegué tarde = I was late // Literally "I arrived late".
+w: perdí = I lost, I missed
+w: porque = because
+r: Why and because :: **¿Por qué?** (two words) asks, **porque** (one word) answers. **¿Por qué** llegaste tarde? **Porque** perdí el autobús. When you say them, the question lifts at the end.
+g: Llegué tarde [porque|por qué|para] perdí el autobús. = I was late because I missed the bus.
+g: ¿Qué tal [fue|fui|fuiste] el viaje? = How was the trip?
+g: ¡Lo [pasamos|pasé|pasaste] genial! = We had a great time!
+b: ¿Qué tal fue tu viaje? = How was your trip?
+b: ¡Perdona, llego tarde! = Sorry I'm late!
+b: ¡Lo pasamos muy bien! = We had a lovely time!
+p: ¿Qué tal fue {a}? = How was {a}?
+ a: el viaje=the trip; tu día=your day; la cena=the dinner; la fiesta=the party; la boda=the wedding
+p: Llegué tarde porque {a}. = I was late because {a}.
+ a: perdí el autobús=I missed the bus; no encontré un taxi=I didn't find a taxi; fui a otra calle=I went to another street; había mucho tráfico=there was a lot of traffic
+q: ¿Qué tal fue tu día? = How was your day? >> Fue muy bonito, gracias. = It was lovely, thank you.
+q: ¿Por qué llegaste tarde? = Why were you late? >> Porque perdí el autobús. = Because I missed the bus.
+## Have you ever? | Swap experiences
+w: ¿has estado en…? = have you been to…?
+w: nunca = never
+w: dos veces = twice, two times
+w: el año pasado = last year
+w: hace dos días = two days ago // Hace plus a length of time is "ago".
+w: cuando = when (at the time that)
+r: Have been, have eaten :: As in English: **he** I have, **has** you have, **ha** he or she has, **hemos** we have, plus a fixed form: **estado** been, **comido** eaten, **visto** seen. In Spain it's also normal for anything today: Hoy **he comido** mucho.
+g: ¿[Has|He|Ha] estado en Madrid? = Have you been to Madrid?
+g: [Nunca|Nada|Siempre] he estado en Barcelona. = I've never been to Barcelona.
+g: He [estado|estar|estoy] dos veces. = I've been twice.
+b: ¿Has estado en España? = Have you been to Spain?
+b: Nunca he estado, pero quiero ir. = I've never been, but I want to go.
+b: Fui el año pasado con mi familia. = I went last year with my family.
+p: ¿Has {a}? = Have you {a}?
+ a: estado en Barcelona=been to Barcelona; comido paella=eaten paella; visto el mar=seen the sea; bebido sangría=drunk sangria
+p: Fui {a} {b}. = I went {a} {b}.
+ a: a España=to Spain; a Grecia=to Greece; a Madrid=to Madrid
+ b: el año pasado=last year; dos veces=twice; cuando era pequeñ<o/a>=when I was little
+q: ¿Has estado en Barcelona? = Have you been to Barcelona? >> No, nunca he estado. = No, I've never been.
+q: ¿Cuándo fuiste a España? = When did you go to Spain? >> Fui el año pasado. = I went last year.
+T: How was your trip? | You're back, and an uncle wants every detail. | m
+<: ¡Hola! ¿Qué tal fue el viaje? = Hello! How was the trip?
+>: ¡Fue perfecto! = It was perfect! | Say it was perfect
+<: ¿Qué hiciste? ¡Cuéntame! = What did you do? Tell me!
+>: Fui a la playa y vi a mis amigos. = I went to the beach and saw my friends. | You went to the beach and saw your friends
+<: ¿Comiste bien? = Did you eat well?
+>: ¡Sí, comí mucho pescado! = Yes, I ate loads of fish! | Say you ate loads of fish
+<: ¿Y por qué llegaste tarde hoy? = And why were you late today?
+>: Perdona, perdí el autobús. = Sorry, I missed the bus. | Apologise: you missed the bus
+<: No pasa nada. ¿Has estado en Barcelona? = Never mind. Have you been to Barcelona?
+>: No, nunca he estado, pero quiero ir. = No, I've never been, but I want to go. | Never, but you want to go
+# u11 | When things go wrong | Get help fast
+## I don't feel well | Explain what hurts
+w: no me encuentro bien = I don't feel well // Literally "I don't find myself well".
+w: me duele = it hurts (me)
+w: la cabeza = the head
+w: una farmacia = a pharmacy
+w: un médico = a doctor
+w: ayuda = help
+r: Hurting works like gustar :: **Me duele** la cabeza: "the head hurts me". For more than one, **me duelen** los pies. Spanish says "the head", not "my head", since it's obvious whose. In an emergency, **112** works across Spain.
+g: Me [duele|duelen|duelo] la cabeza. = My head hurts.
+g: Me [duelen|duele|dueles] los pies. = My feet hurt.
+g: [Necesito|Necesitas|Necesita] un médico. = I need a doctor.
+b: No me encuentro bien, necesito un médico. = I don't feel well, I need a doctor.
+b: Me duele el estómago. = My stomach hurts.
+b: ¿Tiene algo para el dolor de cabeza? = Do you have something for a headache?
+p: Me duele {a}. = {a} hurts.
+ a: la cabeza=My head; el estómago=My stomach; la garganta=My throat; la pierna=My leg; una muela=A tooth
+p: Necesito {a}. = I need {a}.
+ a: un médico=a doctor; ayuda=help; una farmacia=a pharmacy; un taxi=a taxi
+q: ¿Qué te pasa? = What's wrong? >> No me encuentro bien. Me duele la cabeza. = I don't feel well. My head hurts.
+q: ¿Tienes alergias? = Do you have any allergies? >> No, no tengo. = No, I don't.
+## Lost and stolen | Sort out a problem
+w: he perdido el pasaporte = I've lost my passport
+w: mi móvil = my mobile
+w: no funciona = it doesn't work
+w: la llave = the key
+w: un problema = a problem // Ends in -a but takes un.
+w: me he perdido = I'm lost // Literally "I have lost myself".
+r: Say the problem, then ask :: You don't need clever sentences. State it, then use your question: **He perdido la llave. ¿Puede ayudarme?** Two short sentences solve almost anything.
+g: La ducha no [funciona|funciono|funcionan]. = The shower doesn't work.
+g: [He|Has|Ha] perdido la llave. = I've lost the key.
+g: Tengo [un|una] problema. = I have a problem.
+b: Perdone, me he perdido. ¿Puede ayudarme? = Excuse me, I'm lost. Can you help me?
+b: Tengo un problema con la habitación. = I have a problem with the room.
+b: No encuentro mi móvil. = I can't find my mobile.
+p: {a} no funciona. = {a} doesn't work.
+ a: La llave=The key; La ducha=The shower; Mi móvil=My mobile; El wifi=The wifi; Mi tarjeta=My card
+p: He perdido {a}. = I've lost {a}.
+ a: el pasaporte=my passport; la llave=my key; el bolso=my handbag; las gafas=my glasses
+q: ¿Qué ha pasado? = What has happened? >> He perdido el bolso. = I've lost my handbag.
+q: ¿Dónde lo perdiste? = Where did you lose it? >> No sé. Quizás en el taxi. = I don't know. Maybe in the taxi.
+## At the hotel | Check in and fix things
+w: tengo una reserva = I have a booking
+w: una habitación = a room
+w: para tres noches = for three nights
+w: el desayuno = breakfast
+w: una toalla = a towel
+w: ¿puede…? = could you…? (polite)
+r: Polite without -s :: To hotel staff and older strangers, use the **usted** form, which is the same as he or she: **puede**, **tiene**, **quiere**. So ¿**Puede** darme…? could you give me, ¿**Tiene**…? do you have. In a bar with young staff, tú is fine.
+g: ¿[Puede|Puedes|Puedo] darme una toalla, señor? = Could you give me a towel, sir?
+g: Tengo una [reserva|toalla|ducha] para tres noches. = I have a booking for three nights.
+g: ¿A qué hora [es|está|hay] el desayuno? = What time is breakfast?
+b: Buenas tardes, tengo una reserva. = Good afternoon, I have a booking.
+b: ¿A qué hora es el desayuno? = What time is breakfast?
+b: ¿Puede llamar a un taxi? = Could you call a taxi?
+p: ¿Puede darme {a}? = Could you give me {a}?
+ a: una toalla=a towel; la llave=the key; otra habitación=another room; la contraseña del wifi=the wifi password
+p: Una habitación para {a}. = A room for {a}.
+ a: dos personas=two people; una noche=one night; tres noches=three nights; una semana=a week
+q: ¿Tiene reserva? = Do you have a booking? >> Sí, para tres noches. = Yes, for three nights.
+q: ¿Todo bien con la habitación? = Is everything OK with the room? >> No, la ducha no funciona. = No, the shower doesn't work.
+T: A bad morning | You go down to hotel reception. | m
+<: ¡Buenos días! ¿Todo bien? = Good morning! Is everything OK?
+>: No, tengo un problema. La ducha no funciona. = No, I have a problem. The shower doesn't work. | Say you have a problem: the shower doesn't work
+<: ¡Lo siento! ¿Quiere otra habitación? = I'm sorry! Would you like another room?
+>: Sí, por favor. = Yes, please. | Accept
+<: Claro. ¿Algo más? = Of course. Anything else?
+>: Sí, no me encuentro bien. Me duele la cabeza. = Yes, I don't feel well. My head hurts. | You don't feel well: your head hurts
+<: ¡Vaya! ¿Quiere un médico? = Oh dear! Do you want a doctor?
+>: No, gracias. ¿Dónde está la farmacia? = No, thank you. Where is the pharmacy? | No, but ask where the pharmacy is
+<: A la derecha y luego todo recto. ¡Que se mejore! = Right and then straight on. Get well soon!
+>: ¡Gracias por la ayuda! = Thank you for the help! | Thank him for the help
+# u12 | Real conversation | Give opinions, tell stories, keep it flowing
+## I think that… | Have an opinion
+w: creo que = I think that
+w: tienes razón = you're right // Literally "you have reason".
+w: estoy de acuerdo = I agree
+w: depende = it depends
+w: o sea = I mean, so // Spaniards say it constantly. It buys you time.
+w: seguramente = probably
+r: Glue two thoughts together :: **Que** is "that", and unlike English you can't drop it: **Creo que** es buena idea, I think it's a good idea. The same works after sé (I know) and dice (he says).
+g: Creo [que|de|a] tienes razón. = I think you're right.
+g: [Tienes|Eres|Estás] razón. = You're right.
+g: [Estoy|Soy|Tengo] de acuerdo. = I agree.
+b: Creo que es buena idea. = I think it's a good idea.
+b: Estoy de acuerdo, tienes razón. = I agree, you're right.
+b: Depende. Seguramente sí. = It depends. Probably yes.
+p: Creo que {a}. = I think that {a}.
+ a: va a llover=it's going to rain; tienes razón=you're right; es muy caro=it's very expensive; María no viene=Maria isn't coming; tenemos que irnos=we have to leave
+q: ¿Qué piensas? = What do you think? >> Creo que tienes razón. = I think you're right.
+q: ¿Viene Pablo? = Is Pablo coming? >> Seguramente sí, pero no sé. = Probably yes, but I don't know.
+## Telling a story | Link events so people keep listening
+w: bueno = so, well
+w: al principio = at first
+w: de repente = suddenly
+w: al final = in the end
+w: entonces = then, so
+w: me dijo = he told me, she told me
+r: Was doing, then did :: For the background use the "was" past: **estaba** I was, **era** it was, **había** there was. For what happened, use the short past: **vi** I saw. **Estaba** en la playa y de repente **vi** a Pablo.
+g: [Estaba|Estoy|Está] en la playa y vi a Pablo. = I was at the beach and I saw Pablo.
+g: Al [final|principio|repente] comimos todos juntos. = In the end we all ate together.
+g: Me [dijo|dije|digo] que está cerrado. = He told me that it's closed.
+b: Bueno, ayer estaba en el centro. = So, yesterday I was in the centre.
+b: ¡De repente vi a mi hermano! = Suddenly I saw my brother!
+b: Al final fuimos a comer. = In the end we went to eat.
+p: Me dijo que {a}. = She told me that {a}.
+ a: no puede venir=she can't come; vive en España=she lives in Spain; le gusta Inglaterra=she likes England; perdió el tren=she missed the train
+p: Estaba {a} y de repente {b}. = I was {a} and suddenly {b}.
+ a: en la playa=at the beach; en el taxi=in the taxi; en casa=at home
+ b: vi a María=I saw Maria; empezó a llover=it started to rain; me llamó mi madre=my mum called me
+q: ¿Qué te dijo? = What did she tell you? >> Me dijo que no puede venir. = She told me that she can't come.
+## Keeping it going | React like a local
+w: ¿de verdad? = really?
+w: cuéntame = tell me (about it)
+w: ¿qué quieres decir? = what do you mean?
+w: no pasa nada = never mind, it's fine // Literally "nothing happens".
+w: ojalá = I wish, hopefully // From the Arabic for "God willing".
+w: me alegro de verte = it's good to see you
+r: Small reactions do the work :: Good listeners say very little: **¿De verdad?** Really? **¿En serio?** Seriously? **¡Qué bien!** Great! **¡Qué pena!** What a shame! **¡Venga ya!** Come off it! One of these plus **¿Y luego?** (And then?) keeps anyone talking while you catch up.
+g: ¿Qué [quieres|quiero|quiere] decir? = What do you mean?
+g: No [pasa|paso|pasas] nada, vamos mañana. = Never mind, let's go tomorrow.
+g: Me alegro de [verte|ver|veo]. = It's good to see you.
+b: ¿De verdad? ¿Y luego qué pasó? = Really? And then what happened?
+b: ¿Qué quieres decir? ¡Cuéntame! = What do you mean? Tell me!
+b: Me alegro de verte. ¡Hasta pronto! = It's good to see you. See you soon!
+p: {a} ¿Y luego? = {a} And then?
+ a: ¿De verdad?=Really?; ¿En serio?=Seriously?; ¡Qué bien!=Great!; ¡Qué pena!=What a shame!
+p: Me alegro de {a}. = I'm glad {a}.
+ a: verte=to see you; estar aquí=to be here; hablar contigo=to talk to you; conocerte=to meet you
+q: ¡Perdí el avión! = I missed the plane! >> ¿De verdad? ¿Y luego? = Really? And then?
+q: Lo siento, no puedo venir. = Sorry, I can't come. >> No pasa nada. ¡Hasta mañana! = Never mind. See you tomorrow!
+T: Late-night catch-up | You're on the balcony with your partner's sister. | f
+<: Bueno, ¡cuéntame! ¿Qué tal la vida en Inglaterra? = So, tell me! How's life in England?
+>: Bien, ¡pero hace mucho frío! = Good, but it's very cold! | Say good, but it's very cold
+<: ¿De verdad? ¿Quieres vivir aquí? = Really? Do you want to live here?
+>: ¡Ojalá! Creo que es un sitio muy bonito. = I wish! I think it's a very lovely place. | Say you wish! You think it's a lovely place
+<: ¡Ven el año que viene un mes! = Come next year for a month!
+>: ¡Buena idea! Depende del trabajo. = Good idea! It depends on work. | Good idea, but it depends on work
+<: Tu español es muy bueno ahora. = Your Spanish is very good now.
+>: ¡Gracias! Al principio no entendía nada. = Thank you! At first I didn't understand anything. | Thank her. At first you understood nothing
+<: Es tarde. Tengo que dormir. = It's late. I have to sleep.
+>: Yo también. Me alegro de hablar contigo. ¡Buenas noches! = Me too. I'm glad to talk to you. Good night! | You too. Glad you talked. Good night
