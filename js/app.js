@@ -151,6 +151,6 @@ function route() { if (!S.self) return hello(); if (player && location.hash !== 
   addEventListener('hashchange', route); route();
   navigator.storage?.persist?.().catch(() => {});
   if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').catch(() => {});
-  // Once the app is idle, save the speech for the current language so lessons work offline.
-  setTimeout(() => { if (navigator.onLine && !navigator.connection?.saveData) saveAll(S.lang, false).then(dropOld).catch(() => {}); }, 6000);
+  // Once the app is idle, save the speech for both languages so lessons work offline.
+  setTimeout(() => { if (navigator.onLine && !navigator.connection?.saveData) saveAll(S.lang, false).then(() => saveAll(S.lang === 'el' ? 'es' : 'el', false)).then(dropOld).catch(() => {}); }, 6000);
 })();
