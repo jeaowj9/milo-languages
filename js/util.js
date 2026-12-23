@@ -12,10 +12,34 @@ export function toast(msg) { const t = document.createElement('div'); t.classNam
 export function norm(t, lang) {
   t = t.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]/gu, '');
   if (lang === 'el') { for (const [a, b] of [['ει', 'ι'], ['οι', 'ι'], ['υι', 'ι'], ['αι', 'ε'], ['ου', 'U'], ['αυ', 'αβ'], ['ευ', 'εβ'], ['η', 'ι'], ['υ', 'ι'], ['ω', 'ο'], ['ς', 'σ'], ['γγ', 'γκ']]) t = t.replaceAll(a, b); return t.replace(/(.)\1/g, '$1'); }
-  return t.replaceAll('v', 'b').replaceAll('h', '');
+  return t.replaceAll('v', 'b').replaceAll('h', '').replaceAll('ll', 'y');
 }
 // 0 to 1: how close what was heard is to what was meant (edit distance).
+// Speech services often write numbers as digits, so spell them out again (0 to 100).
+const N = {
+  es: 'cero uno|una dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte veintiuno|veintiuna veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete veintiocho veintinueve'.split(' '),
+  el: 'μηδέν ένα|ένας|μία δύο τρία|τρεις τέσσερα|τέσσερις πέντε έξι επτά οκτώ εννιά|εννέα δέκα έντεκα δώδεκα δεκατρία|δεκατρείς δεκατέσσερα|δεκατέσσερις δεκαπέντε δεκαέξι δεκαεπτά δεκαοκτώ δεκαεννιά|δεκαεννέα'.split(' '),
+  esT: '_ _ _ treinta cuarenta cincuenta sesenta setenta ochenta noventa cien'.split(' '),
+  elT: '_ _ είκοσι τριάντα σαράντα πενήντα εξήντα εβδομήντα ογδόντα ενενήντα εκατό'.split(' '),
+};
+function words(n, lang) {
+  const u = N[lang]; if (n < u.length) return u[n].split('|');
+  const t = N[lang + 'T'][Math.floor(n / 10)], r = n % 10; if (!t || n > 100) return [String(n)];
+  return r ? u[r].split('|').map(x => t + (lang === 'es' ? ' y ' : ' ') + x) : [t];
+}
+function spellings(h, lang) {
+  h = h.replace(/(\d+)\s*€|€\s*(\d+)/g, (_, a, b) => (a || b) + (lang === 'el' ? ' ευρώ' : ' euros'))
+    .replace(/(\d+):(15|30)/g, (_, a, m) => a + (lang === 'el' ? (m === '30' ? ' και μισή' : ' και τέταρτο') : (m === '30' ? ' y media' : ' y cuarto')));
+  let out = [''];
+  for (const p of h.split(/(\d+)/)) out = (/^\d+$/.test(p) ? words(+p, lang) : [p]).flatMap(w => out.map(o => o + w)).slice(0, 16);
+  return out;
+}
+const NOT = { el: /(?<!\p{L})(δεν|δε|μην|μη)(?!\p{L})/giu, es: /(?<!\p{L})no(?!\p{L})/giu };
 export function close(a, b, lang) {
+  const nots = s => (s.match(NOT[lang]) || []).length, best = Math.max(...spellings(b, lang).map(x => score(a, x, lang)));
+  return nots(a) === nots(b) ? best : Math.min(best, .8);   // a missing or extra "not" is never "Understood you"
+}
+function score(a, b, lang) {
   a = norm(a, lang); b = norm(b, lang); if (!a || !b) return 0;
   let p = Array.from({ length: b.length + 1 }, (_, i) => i);
   for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; }

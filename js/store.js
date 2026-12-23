@@ -33,4 +33,6 @@ export function schedule(c, g, now = Date.now()) {  // g: 1 missed, 2 nearly, 3 
   const m = new Date(now); m.setHours(3, 0, 0, 0); c.due = m.getTime() + Math.max(1, Math.round(c.s)) * DAY; return c;
 }
 export function grade(key, g) { const C = P().cards; C[key] = schedule(C[key], g); save(); }
-export const due = (l = S.lang) => Object.entries(P(l).cards).filter(([, c]) => c.due <= Date.now()).sort((a, b) => recall(a[1]) - recall(b[1])).map(([k]) => k);
+// Cards whose text has left the course stay saved but are never asked for.
+let taught = () => true; export const setTaught = f => { taught = f; };
+export const due = (l = S.lang) => Object.entries(P(l).cards).filter(([k, c]) => c.due <= Date.now() && taught(l, k)).sort((a, b) => recall(a[1]) - recall(b[1])).map(([k]) => k);

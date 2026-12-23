@@ -21,12 +21,15 @@ async function url(lang, text, v) {
 const el = new Audio(); el.preload = 'auto';
 // iPhones only allow sound after a tap, and then only from a player that was used in that tap.
 const SILENT = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA==';
-let open = false; addEventListener('pointerdown', () => { if (open) return; open = true; if (el.paused) { el.src = SILENT; el.play().catch(() => { open = false; }); } }, true);
+let open = false; const unlock = () => { if (open || !el.paused) return; open = true; el.src = SILENT; el.play().catch(() => { open = false; }); };
+for (const t of ['touchend', 'pointerup', 'click', 'keydown']) addEventListener(t, unlock, true);
 let turn = 0;
-export function stop() { turn++; el.pause(); }
-export async function play(text, { v = 0, slow = false, lang = S.lang, src = null } = {}) {
+let cancelMic = null;
+export function stop() { turn++; el.pause(); cancelMic?.(); cancelMic = null; }
+addEventListener('visibilitychange', () => { if (document.hidden) { cancelMic?.(); cancelMic = null; } });
+export async function play(text, { v = 0, slow = false, rate = 1, lang = S.lang, src = null } = {}) {
   const t = ++turn; let u; try { u = src || await url(lang, text, v); } catch { return 'offline'; } if (!u) return 'none'; if (t !== turn) return 'stopped';
-  el.src = u; el.preservesPitch = true; el.webkitPreservesPitch = true; el.playbackRate = slow ? .7 : 1;
+  el.src = u; el.preservesPitch = true; el.webkitPreservesPitch = true; el.playbackRate = slow ? .7 : rate;
   try { await el.play(); } catch { return 'blocked'; }
   await Promise.race([new Promise(r => { el.onended = r; el.onpause = r; el.onerror = r; }), sleep(20000)]); return 'played';
 }
@@ -43,24 +46,35 @@ export async function trackUrl(lang, unit) { const t = (await manifest())[lang].
 const SR = self.SpeechRecognition || self.webkitSpeechRecognition;
 export const canCheck = () => !!SR, canRecord = () => !!(navigator.mediaDevices?.getUserMedia && self.MediaRecorder);
 const homeApp = () => navigator.standalone === true;   // iPhone Home Screen apps have often refused speech checking
-export const micMode = () => S.set.mic || (canCheck() && !homeApp() ? 'check' : canRecord() ? 'record' : 'off');
+let fallback = ''; export const fallBack = () => { fallback = 'record'; }, clearFallBack = () => { fallback = ''; };
+export const micMode = () => (fallback && canRecord() ? fallback : '') || S.set.mic || (canCheck() && !homeApp() ? 'check' : canRecord() ? 'record' : 'off');
 // Starts listening. stop() ends it. The promise gives { heard } or { mine: url } or { error }.
 export function listen(lang) {
   stop(); const mode = micMode(); let stopIt = () => {};
   if (mode === 'check' && canCheck()) {
     const done = new Promise(res => {
-      const r = new SR(); r.lang = lang === 'el' ? 'el-GR' : 'es-ES'; r.interimResults = false; r.maxAlternatives = 4; let out = null;
+      const r = new SR(); r.lang = lang === 'el' ? 'el-GR' : 'es-ES'; r.interimResults = false; r.maxAlternatives = 4; let out = null, over = false, cap, dead;
+      const end = v => { if (over) return; over = true; clearTimeout(cap); clearTimeout(dead); res(v); };
       r.onresult = e => { out = { heard: [...e.results[e.results.length - 1]].map(x => x.transcript) }; };
-      r.onerror = e => { out = { error: e.error }; }; r.onend = () => res(out || { error: 'no-speech' });
-      stopIt = () => { try { r.stop(); } catch {} }; try { r.start(); } catch { res({ error: 'failed' }); } setTimeout(stopIt, 9000);
+      r.onerror = e => { out = { error: e.error }; }; r.onend = () => end(out || { error: 'no-speech' });
+      // WebKit bug 321436: the recognizer can go silent and never send "end".
+      stopIt = () => { try { r.stop(); } catch {} dead ||= setTimeout(() => { try { r.abort(); } catch {} end(out || { error: 'hung' }); }, 3000); };
+      cancelMic = () => { try { r.abort(); } catch {} end({ error: 'aborted' }); };
+      try { r.start(); } catch { end({ error: 'failed' }); return; } cap = setTimeout(stopIt, 9000);
     });
     return { mode, done, stop: () => stopIt() };
   }
+  let quit = false; stopIt = () => { quit = true; }; cancelMic = () => stopIt();
   const done = (async () => {
-    let st; try { st = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { return { error: e.name === 'NotAllowedError' ? 'not-allowed' : 'no-mic' }; }
-    const rec = new MediaRecorder(st), bits = []; rec.ondataavailable = e => e.data.size && bits.push(e.data);
-    const end = new Promise(r => { rec.onstop = r; }); stopIt = () => { if (rec.state !== 'inactive') rec.stop(); }; rec.start(); const t = setTimeout(stopIt, 9000); await end; clearTimeout(t); st.getTracks().forEach(x => x.stop());
-    return { mine: URL.createObjectURL(new Blob(bits, { type: rec.mimeType })) };
+    const as = t => { try { if (navigator.audioSession) navigator.audioSession.type = t; } catch {} };
+    let st; try { as('play-and-record'); st = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (e) { as('auto'); return { error: e.name === 'NotAllowedError' ? 'not-allowed' : 'no-mic' }; }
+    const off = () => { st.getTracks().forEach(x => x.stop()); as('playback'); };
+    if (quit) { off(); return { error: 'aborted' }; }
+    try {
+      const rec = new MediaRecorder(st), bits = []; rec.ondataavailable = e => e.data.size && bits.push(e.data);
+      const end = new Promise(r => { rec.onstop = r; rec.onerror = r; }); stopIt = () => { if (rec.state !== 'inactive') rec.stop(); }; rec.start(); const t = setTimeout(stopIt, 9000); await end; clearTimeout(t); off();
+      return { mine: URL.createObjectURL(new Blob(bits, { type: rec.mimeType })) };
+    } catch { off(); return { error: 'no-mic' }; }
   })();
   return { mode: 'record', done, stop: () => stopIt() };
 }
