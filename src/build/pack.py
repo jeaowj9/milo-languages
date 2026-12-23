@@ -9,7 +9,7 @@ key = lambda lang, slot, t: hashlib.sha1(f'{lang}|{slot}|{t}'.encode()).hexdiges
 h8 = lambda b: hashlib.sha1(b).hexdigest()[:10]
 def enc(k):
     f = MP + k + '.mp3'
-    if not os.path.exists(f): subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', W + k + '.wav', '-ac', '1', '-ar', '24000', '-b:a', '48k', '-write_xing', '0', '-id3v2_version', '0', '-map_metadata', '-1', f], check=True)
+    if not os.path.exists(f) or os.path.getmtime(f) < os.path.getmtime(W + k + '.wav'): subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', W + k + '.wav', '-ac', '1', '-ar', '24000', '-b:a', '48k', '-write_xing', '0', '-id3v2_version', '0', '-map_metadata', '-1', f], check=True)
     return open(f, 'rb').read()
 def slots(t, n, role):
     x = int(hashlib.sha1(t.encode()).hexdigest(), 16)

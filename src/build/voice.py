@@ -26,23 +26,32 @@ def tts(lang, voice, text, take):
     else:
         g = s.GenerationConfig(); g.sid = voice; g.num_steps = 8 + 2 * take if lang == 'el' else 6; g.speed = .92 if lang == 'el' else 1.0; g.extra = {'lang': lang}
         a = sup.generate(text, g); y = resample_poly(np.array(a.samples), 80, 147)
-    e = np.abs(y); thr = max(.012, e.max() * .03); on = np.where(e > thr)[0]
-    if len(on): y = y[max(0, on[0] - 1200):on[-1] + 2600]
+    # Trim the silence, but keep soft openings: Greek theta is far quieter than the vowel after it.
+    e = np.abs(y); on = np.where(e > max(.012, e.max() * .03))[0]; soft = np.where(e > max(.0025, e.max() * .006))[0]
+    if len(on): y = y[max(0, on[0] - 4300, soft[0] - 700):min(on[-1] + 5000, soft[-1] + 1400)]
     rms = np.sqrt(np.mean(y ** 2)) + 1e-6; y = y * min(.09 / rms, .92 / (np.abs(y).max() + 1e-6))
     n = 240; y[:n] *= np.linspace(0, 1, n); y[-n * 3:] *= np.linspace(1, 0, n * 3)
     return y.astype('float32')
 def hear(lang, y):
-    y = resample_poly(y, 2, 3).astype('float32'); st = asr[lang].create_stream(); st.set_option('max_tokens_per_second', '25')
+    y = resample_poly(y, 2, 3).astype('float32'); st = asr[lang].create_stream(); st.set_option('max_tokens_per_second', '14')
     st.accept_waveform(16000, np.concatenate([np.zeros(6400, 'float32'), y, np.zeros(9600, 'float32')])); asr[lang].decode_stream(st); return st.result.text
 NUM = {}
 def norm(t, lang):
     t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if not unicodedata.combining(c)); t = re.sub(r'[^\w]', '', t)
-    if lang == 'el':  # compare by sound, since Greek spells one sound many ways
-        for a, b in (('ει', 'ι'), ('οι', 'ι'), ('υι', 'ι'), ('αι', 'ε'), ('ου', 'U'), ('αυ', 'αβ'), ('ευ', 'εβ'), ('η', 'ι'), ('υ', 'ι'), ('ω', 'ο'), ('ς', 'σ'), ('γγ', 'γκ')): t = t.replace(a, b)
+    if lang == 'el':  # compare by sound, since Greek spells one sound many ways. The transcriber often writes a correct theta as sigma
+        for a, b in (('ει', 'ι'), ('οι', 'ι'), ('υι', 'ι'), ('αι', 'ε'), ('ου', 'U'), ('αυ', 'αβ'), ('ευ', 'εβ'), ('η', 'ι'), ('υ', 'ι'), ('ω', 'ο'), ('ς', 'σ'), ('θ', 'σ'), ('γγ', 'γκ')): t = t.replace(a, b)
         t = re.sub(r'(.)\1', r'\1', t)
     else: t = t.replace('v', 'b').replace('h', '')
     return t
-def score(lang, text, heard): return difflib.SequenceMatcher(None, norm(text, lang), norm(heard, lang)).ratio()
+NUMS = {'el': 'ένα έναν μία μια δύο τρία τρεις τέσσερα τέσσερις πέντε έξι επτά οκτώ εννιά δέκα έντεκα δώδεκα δεκαπέντε είκοσι τριάντα σαράντα πενήντα εξήντα ογδόντα εκατό και μισή τέταρτο κιλό'.split(), 'es': 'uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce quince veinte veintidós veinticinco treinta cuarenta cincuenta sesenta setenta cien y media cuarto kilo de'.split()}
+def score(lang, text, heard):
+    if re.search(r'\d', heard):  # the transcriber writes numbers as digits, so compare the other words
+        bare = lambda t: ' '.join(w for w in re.sub(r'\d[\d.,:]*', ' ', t.lower()).split() if re.sub(r'\W', '', w) not in NUMS[lang] + ['kg'])
+        text, heard = bare(text), bare(heard)
+        if not norm(text, lang): return .95
+    a, b = norm(text, lang), norm(heard, lang)
+    if len(b) > 2 * len(a): b = b[:len(a)]  # it sometimes loops on short words
+    return difflib.SequenceMatcher(None, a, b).ratio()
 def key(lang, voice, text): return hashlib.sha1(f'{lang}|{voice}|{text}'.encode()).hexdigest()[:16]
 def jobs():
     en = {}
@@ -60,7 +69,7 @@ def jobs():
             en[f"{'Greek' if lang == 'el' else 'Spanish'}. {u['name']}. Listen, then say it out loud in the gap."] = 1
     for t in en: yield 'en', 'n', t
 def save(f, lang, sl, t, q, y, h):
-    sf.write(f + '.wav', y, SR); json.dump(dict(lang=lang, slot=sl, text=t, q=q, heard=h), open(f + '.json', 'w'), ensure_ascii=False)
+    sf.write(f + '.wav', y, SR); json.dump(dict(lang=lang, slot=sl, text=t, q=q, heard=h, v=2), open(f + '.json', 'w'), ensure_ascii=False)
 if __name__ == '__main__':
     # "record" makes a first take of everything. "check" transcribes each take and re-records the ones that don't match.
     mode = sys.argv[3]; out = ROOT + '/work'; os.makedirs(out, exist_ok=True)
@@ -68,12 +77,12 @@ if __name__ == '__main__':
         if i % of != shard: continue
         f = f'{out}/{key(lang, sl, t)}'; V = VOICE[lang][sl]
         if mode == 'record':
-            if not os.path.exists(f + '.json'): save(f, lang, sl, t, None, tts(lang, V[0], t, 0), '')
+            if not os.path.exists(f + '.json') or (lang != 'en' and json.load(open(f + '.json')).get('v') != 2): save(f, lang, sl, t, None, tts(lang, V[0], t, 0), '')
             continue
         if not os.path.exists(f + '.json'): save(f, lang, sl, t, None, tts(lang, V[0], t, 0), '')
         if lang == 'en' or json.load(open(f + '.json'))['q'] is not None: continue
         y = sf.read(f + '.wav', dtype='float32')[0]; best = (-1, y, '')
-        for take in range(4):
+        for take in range(3):
             if take: y = tts(lang, V[take % len(V)], t, take)
             h = hear('quick' if lang == 'es' and take == 0 else lang, y); q = score(lang, t, h)
             if lang == 'es' and take == 0 and q < .93: h = hear(lang, y); q = score(lang, t, h)
